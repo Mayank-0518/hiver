@@ -1,0 +1,2062 @@
+[
+  {
+    "id": "cs_001",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "jane.doe@customer.com",
+      "to": "support@ourcompany.com",
+      "subject": "Order #4521 \u2014 still not delivered",
+      "body": "Hi,\n\nI placed order #4521 ten days ago and it still hasn't arrived. The tracking page hasn't updated since last Tuesday. Can someone please look into this?\n\nThanks,\nJane"
+    },
+    "intent": "apologize for delay, provide tracking update, offer resolution",
+    "reply": {
+      "subject": "Re: Order #4521 \u2014 still not delivered",
+      "body": "Hi Jane,\n\nI sincerely apologize for the delay with your order. I've looked into it and can see the package was held at our distribution center due to a processing backlog.\n\nIt's now been dispatched and you should receive it within 2-3 business days. Your updated tracking number is: TB-88291-XX.\n\nIf it doesn't arrive by Friday, please reply to this email and I'll personally arrange a replacement or full refund \u2014 whichever you prefer.\n\nSorry again for the inconvenience.\n\nBest,\nSupport Team"
+    },
+    "metadata": {
+      "tone": "empathetic_professional",
+      "urgency": "high",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "cs_002",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "alex.smith@client.net",
+      "to": "helpdesk@ourfirm.com",
+      "subject": "Concern with Order #8172",
+      "body": "Hello,\n\nIt's been two weeks since I ordered #8172, but the status is still 'processing'. Could you check what's causing the delay?\n\nAppreciate your help,\nAlex"
+    },
+    "intent": "apologize for delay, provide order update, offer assistance",
+    "reply": {
+      "subject": "Re: Concern with Order #8172",
+      "body": "Hello Alex,\n\nSorry for the inconvenience with your order. We've experienced an unexpected surge in demand, causing delays. Your order is now being processed, and you can expect it to ship within the next 48 hours. You'll receive an email with tracking details once it's on its way.\n\nIf you have any questions, feel free to ask.\n\nBest regards,\nCustomer Support"
+    },
+    "metadata": {
+      "tone": "apologetic_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_003",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "sarah.johnson@buyer.io",
+      "to": "support@ourservices.com",
+      "subject": "Missing Order #2791",
+      "body": "Hi,\n\nI'm writing about order #2791, which was supposed to arrive last week. The tracking says 'delivered', but I haven't received it. Can you help me resolve this issue?\n\nThanks,\nSarah"
+    },
+    "intent": "investigate missing order, provide resolution options",
+    "reply": {
+      "subject": "Re: Missing Order #2791",
+      "body": "Hi Sarah,\n\nI've checked on the status of your order, and it seems there was a discrepancy with the delivery confirmation. I'm going to send a replacement order right away, and you should receive it within 3-5 business days. In the meantime, please let me know if you have any questions or concerns.\n\nSorry again for the trouble.\n\nBest,\nSupport Team"
+    },
+    "metadata": {
+      "tone": "empathetic_professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_004",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "tom.davis@shopper.org",
+      "to": "customer.service@ourcompany.net",
+      "subject": "Delayed Order #6543",
+      "body": "Hi Support,\n\nOrder #6543 was due last Friday, but I still haven't gotten it. Can you give me an update on when I might receive it?"
+    },
+    "intent": "apologize for delay, provide estimated delivery time",
+    "reply": {
+      "subject": "Re: Delayed Order #6543",
+      "body": "Hi Tom,\n\nI apologize for the delay with your order. Due to unforeseen circumstances, our shipping timeline was impacted. You can expect to receive your order by the end of this week. I'll make sure to send you a tracking update as soon as it's available.\n\nThank you for your patience.\n\nBest regards,\nSupport"
+    },
+    "metadata": {
+      "tone": "polite_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_005",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "lisa.nguyen@customer.support",
+      "to": "help@ourbusiness.com",
+      "subject": "Order #9431 Not Received",
+      "body": "Dear Support Team,\n\nI ordered #9431 over three weeks ago, and it hasn't arrived yet. The tracking information hasn't updated since it left the warehouse. I'd appreciate it if you could look into this.\n\nThank you,\nLisa"
+    },
+    "intent": "investigate undelivered order, offer compensation",
+    "reply": {
+      "subject": "Re: Order #9431 Not Received",
+      "body": "Dear Lisa,\n\nI've investigated the issue with your order, and it appears that it was lost in transit. I'm truly sorry for the inconvenience this has caused. As a gesture of goodwill, I'd like to offer you a 20% discount on your next purchase, in addition to reshipping your order via expedited shipping.\n\nPlease let me know if this is acceptable to you.\n\nBest regards,\nSupport"
+    },
+    "metadata": {
+      "tone": "empathetic_professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_006",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "daniel.kim@purchaser.co",
+      "to": "service@ourstore.com",
+      "subject": "Order #1187 Status Inquiry",
+      "body": "Hi,\n\nCould you please provide an update on the status of my order #1187? It was supposed to be delivered a week ago.\n\nThanks,\nDaniel"
+    },
+    "intent": "apologize for delay, provide order status update",
+    "reply": {
+      "subject": "Re: Order #1187 Status Inquiry",
+      "body": "Hi Daniel,\n\nSorry for the delay with your order. After checking, I found that there was an issue with the shipping address. I've corrected the address, and your order will be shipped out today. You'll receive an email with the tracking details soon.\n\nIf you have any further questions, feel free to ask.\n\nBest regards,\nCustomer Service"
+    },
+    "metadata": {
+      "tone": "polite_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_007",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "mike.chen@gmail.com",
+      "to": "help@techstore.com",
+      "subject": "Refund request for defective headphones",
+      "body": "Hello,\n\nI bought wireless headphones from your store last week (order #7823). The right earbud stopped working after just 2 days. I'd like a refund please.\n\nI can send photos if needed.\n\nMike"
+    },
+    "intent": "acknowledge the issue, approve the refund, explain the return process",
+    "reply": {
+      "subject": "Re: Refund request for defective headphones",
+      "body": "Hi Mike,\n\nI'm sorry to hear about the issue with your headphones. That's definitely not the experience we want you to have.\n\nI've approved a full refund for order #7823. Here's what to do next:\n\n1. You'll receive a prepaid return label at this email within the hour\n2. Pack the headphones in any box and drop them off at any courier location\n3. Once we receive them, your refund will be processed within 3-5 business days\n\nNo need to send photos \u2014 we trust your report. If you'd like a replacement instead of a refund, just let me know.\n\nBest regards,\nCustomer Care Team"
+    },
+    "metadata": {
+      "tone": "helpful_professional",
+      "urgency": "medium",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "cs_008",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "sarah.patel@yahoo.com",
+      "to": "support@electrostore.com",
+      "subject": "Defective tablet return and refund",
+      "body": "Hi,\n\nI received a faulty tablet (order #6542) from your store on January 10th. The screen is cracked and it won't turn on. Can I get a refund?\n\nThanks,\nSarah"
+    },
+    "intent": "acknowledge the issue, approve the refund, explain the return process",
+    "reply": {
+      "subject": "Re: Defective tablet return and refund",
+      "body": "Hello Sarah,\n\nSorry to hear that your tablet is defective. We're happy to help.\n\nI've approved a full refund for order #6542. To proceed with the return, please follow these steps:\n\n1. A prepaid return label will be emailed to you shortly\n2. Carefully pack the tablet and send it back to us\n3. Your refund will be processed within 5-7 business days after we receive the tablet\n\nIf you have any questions, feel free to ask.\n\nBest regards,\nElectrostore Customer Support"
+    },
+    "metadata": {
+      "tone": "helpful_professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_009",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "tom.harris@outlook.com",
+      "to": "customer.service@techshop.com",
+      "subject": "Faulty laptop power adapter",
+      "body": "Hi Customer Service,\n\nI bought a laptop from your store last month (order #2198). Unfortunately, the power adapter stopped working after a week. Can you please send a replacement or provide a refund?\n\nThanks,\nTom"
+    },
+    "intent": "acknowledge the issue, approve the refund, explain the return process",
+    "reply": {
+      "subject": "Re: Faulty laptop power adapter",
+      "body": "Hi Tom,\n\nSorry to hear that the power adapter is not working. We apologize for the inconvenience.\n\nI've approved a replacement power adapter for order #2198. You will receive a new adapter within 7-10 business days.\n\nIf you would prefer a refund instead, please let us know and we will process it promptly.\n\nBest regards,\nTechshop Customer Service"
+    },
+    "metadata": {
+      "tone": "helpful_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_010",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "emily.taylor@gmail.com",
+      "to": "helpdesk@computerstore.com",
+      "subject": "Return and refund for non-functional mouse",
+      "body": "Hello,\n\nI purchased a wireless mouse from your store on February 20th (order #4671). The mouse doesn't work at all. I'd like to return it and get a refund please.\n\nEmily"
+    },
+    "intent": "acknowledge the issue, approve the refund, explain the return process",
+    "reply": {
+      "subject": "Re: Return and refund for non-functional mouse",
+      "body": "Hi Emily,\n\nSorry to hear that the wireless mouse is not working. We're here to help.\n\nI've approved a full refund for order #4671. Here's what you need to do:\n\n1. You will receive a prepaid return label via email\n2. Pack the mouse and send it back to us\n3. Once we receive the mouse, your refund will be processed within 3-5 business days\n\nIf you need any assistance, don't hesitate to contact us.\n\nBest regards,\nComputerstore Helpdesk"
+    },
+    "metadata": {
+      "tone": "helpful_professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_011",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "david.lee@aol.com",
+      "to": "support@electronicstore.com",
+      "subject": "Defective keyboard return",
+      "body": "Hi Support Team,\n\nI bought a keyboard from your store on March 1st (order #9821). The keyboard is defective and some keys don't work. Can I get a refund or replacement?\n\nThanks,\nDavid"
+    },
+    "intent": "acknowledge the issue, approve the refund, explain the return process",
+    "reply": {
+      "subject": "Re: Defective keyboard return",
+      "body": "Hello David,\n\nSorry to hear that the keyboard is defective. We apologize for the inconvenience.\n\nI've approved a full refund for order #9821. To return the keyboard, please follow these steps:\n\n1. A prepaid return label will be emailed to you\n2. Pack the keyboard and send it back to us\n3. Your refund will be processed within 5-7 business days after we receive the keyboard\n\nIf you prefer a replacement keyboard, please let us know and we will send one promptly.\n\nBest regards,\nElectronicstore Support Team"
+    },
+    "metadata": {
+      "tone": "helpful_professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_012",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "olivia.martin@icloud.com",
+      "to": "customer.care@techstore.com",
+      "subject": "Return of faulty smartphone",
+      "body": "Hi Customer Care,\n\nI purchased a smartphone from your store on January 25th (order #1357). Unfortunately, the phone's screen is cracked and it won't turn on. Can you please assist me with a return and refund?\n\nThanks,\nOlivia"
+    },
+    "intent": "acknowledge the issue, approve the refund, explain the return process",
+    "reply": {
+      "subject": "Re: Return of faulty smartphone",
+      "body": "Hello Olivia,\n\nSorry to hear that the smartphone is faulty. We're here to help.\n\nI've approved a full refund for order #1357. To proceed with the return, please follow these steps:\n\n1. You will receive a prepaid return label via email\n2. Carefully pack the phone and send it back to us\n3. Your refund will be processed within 3-5 business days after we receive the phone\n\nIf you need any assistance or have questions, feel free to contact us.\n\nBest regards,\nTechstore Customer Care"
+    },
+    "metadata": {
+      "tone": "helpful_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_013",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "sarah.k@enterprise.co",
+      "to": "support@saasplatform.com",
+      "subject": "Can't access my account \u2014 password reset not working",
+      "body": "Hi support,\n\nI've been trying to reset my password for the past hour but the reset email never arrives. I've checked spam. I need access urgently as I have a client demo in 2 hours.\n\nMy account email is sarah.k@enterprise.co.\n\nPlease help ASAP.\n\nSarah"
+    },
+    "intent": "acknowledge urgency, manually reset the account, provide temporary access",
+    "reply": {
+      "subject": "Re: Can't access my account \u2014 password reset not working",
+      "body": "Hi Sarah,\n\nI understand the urgency \u2014 let me help right away.\n\nI've manually reset your password. Here's your temporary access:\n\n  Temporary password: TempAccess_2024!\n  Login at: https://app.saasplatform.com/login\n\nPlease change this password immediately after logging in (Settings \u2192 Security \u2192 Change Password).\n\nThe reset email issue was likely caused by your company's email filter. I've also added our domain to the allowlist on our end to prevent this in the future.\n\nGood luck with your demo! Let me know if you need anything else.\n\nBest,\nSupport Team"
+    },
+    "metadata": {
+      "tone": "urgent_helpful",
+      "urgency": "critical",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "cs_014",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "emily.w@financorp.net",
+      "to": "support@saasplatform.com",
+      "subject": "Urgent: Can't access my account due to password reset issue",
+      "body": "Hi support, I'm experiencing issues with password reset. I have a meeting in an hour and need access ASAP. My account email is emily.w@financorp.net. Please assist urgently."
+    },
+    "intent": "acknowledge urgency, manually reset the account, provide temporary access",
+    "reply": {
+      "subject": "Re: Urgent: Can't access my account due to password reset issue",
+      "body": "Hi Emily, I've manually reset your password. Your temporary access details are: Temporary password: TempAccess_2024!, Login at: https://app.saasplatform.com/login. Please change this password after logging in. I've also added our domain to your company's allowlist to prevent future issues. Good luck with your meeting!"
+    },
+    "metadata": {
+      "tone": "urgent_helpful",
+      "urgency": "critical",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_015",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "david.l@techfirm.io",
+      "to": "support@saasplatform.com",
+      "subject": "Password reset not working for my account",
+      "body": "Hi support, I've tried resetting my password multiple times but haven't received the reset email. I've checked spam and junk folders. I need access to my account for a project deadline today. My account email is david.l@techfirm.io. Can you please help me?"
+    },
+    "intent": "acknowledge urgency, manually reset the account, provide temporary access",
+    "reply": {
+      "subject": "Re: Password reset not working for my account",
+      "body": "Hi David, I understand the urgency of your situation. I've manually reset your password and provided temporary access: Temporary password: TempAccess_2024!, Login at: https://app.saasplatform.com/login. Please change this password immediately after logging in. If you have any further issues, don't hesitate to contact us."
+    },
+    "metadata": {
+      "tone": "helpful",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_016",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "olivia.t@marketingco.com",
+      "to": "support@saasplatform.com",
+      "subject": "Can't access account due to password reset issue",
+      "body": "Hi support, I'm having trouble accessing my account. I've tried resetting my password but the reset email never arrives. I have a critical deadline to meet today. Can you please assist me with this issue? My account email is olivia.t@marketingco.com."
+    },
+    "intent": "acknowledge urgency, manually reset the account, provide temporary access",
+    "reply": {
+      "subject": "Re: Can't access account due to password reset issue",
+      "body": "Hi Olivia, I've manually reset your password to ensure you can meet your deadline. Your temporary access details are: Temporary password: TempAccess_2024!, Login at: https://app.saasplatform.com/login. Please update your password after logging in. If you encounter any further issues, please don't hesitate to reach out."
+    },
+    "metadata": {
+      "tone": "supportive",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_017",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "james.b@itcompany.net",
+      "to": "support@saasplatform.com",
+      "subject": "Urgent: Account access issue due to password reset",
+      "body": "Hi support, I'm experiencing a critical issue with my account access. Despite trying multiple times, the password reset email doesn't arrive. I need immediate assistance as I have a client meeting in 30 minutes. My account email is james.b@itcompany.net. Please help ASAP."
+    },
+    "intent": "acknowledge urgency, manually reset the account, provide temporary access",
+    "reply": {
+      "subject": "Re: Urgent: Account access issue due to password reset",
+      "body": "Hi James, I've taken immediate action to resolve your issue. Your password has been manually reset. To access your account, use: Temporary password: TempAccess_2024!, Login at: https://app.saasplatform.com/login. Remember to change your password after logging in. I've also added measures to prevent this issue in the future."
+    },
+    "metadata": {
+      "tone": "urgent_helpful",
+      "urgency": "critical",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_018",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "lucas.r@devstudio.io",
+      "to": "support@saasplatform.com",
+      "subject": "Password reset issue preventing account access",
+      "body": "Hi support, I've been trying to reset my password for hours but the reset email never comes through. I've checked all folders and tried different browsers. I need access for a project. My account email is lucas.r@devstudio.io. Can you please assist me with this?"
+    },
+    "intent": "acknowledge urgency, manually reset the account, provide temporary access",
+    "reply": {
+      "subject": "Re: Password reset issue preventing account access",
+      "body": "Hi Lucas, I've reset your password manually. You can access your account with: Temporary password: TempAccess_2024!, Login at: https://app.saasplatform.com/login. After logging in, please update your password for security. I've also made adjustments to prevent email delivery issues in the future."
+    },
+    "metadata": {
+      "tone": "helpful",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_001",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "david.r@partnerco.com",
+      "to": "alex@ourcompany.com",
+      "subject": "Q3 partnership review \u2014 scheduling",
+      "body": "Hi Alex,\n\nIt's time for our quarterly partnership review. Could we find 60 minutes sometime next week? I'm flexible Monday through Wednesday.\n\nWould be great to cover the revenue numbers and discuss the renewal.\n\nBest,\nDavid"
+    },
+    "intent": "propose specific times, confirm agenda topics",
+    "reply": {
+      "subject": "Re: Q3 partnership review \u2014 scheduling",
+      "body": "Hi David,\n\nGreat, let's get that on the calendar. Here are a few slots that work for me:\n\n- Monday 2:00\u20133:00 PM\n- Tuesday 10:00\u201311:00 AM\n- Wednesday 3:00\u20134:00 PM\n\nAll times are EST. Let me know which works best and I'll send the invite.\n\nFor the agenda, revenue numbers and renewal discussion sound perfect. I'd also like to add a quick update on the integration roadmap if that works for you.\n\nLooking forward to it.\n\nBest,\nAlex"
+    },
+    "metadata": {
+      "tone": "professional_friendly",
+      "urgency": "medium",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "mt_002",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "emily.t@techfirm.com",
+      "to": "samantha@ourcompany.com",
+      "subject": "End of Q2 review and planning",
+      "body": "Hi Samantha,\n\nAs we approach the end of Q2, I'd love to schedule a call to review our partnership progress. Are you available this week or next?"
+    },
+    "intent": "propose specific times, confirm agenda topics",
+    "reply": {
+      "subject": "Re: End of Q2 review and planning",
+      "body": "Hi Emily,\n\nI'm available Wednesday or Thursday of this week. How about 11:00 AM or 2:00 PM EST? I'd like to discuss the sales pipeline and marketing initiatives during our call.\n\nBest,\nSamantha"
+    },
+    "metadata": {
+      "tone": "professional_polite",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_003",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "jason.l@ventureco.com",
+      "to": "kevin@ourcompany.com",
+      "subject": "Q1 partnership performance review",
+      "body": "Hi Kevin,\n\nIt's time for our quarterly review. I've attached the latest performance report. Let's schedule a call for this week to discuss the highlights and challenges.\n\nLooking forward to your feedback."
+    },
+    "intent": "propose specific times, confirm agenda topics",
+    "reply": {
+      "subject": "Re: Q1 partnership performance review",
+      "body": "Hi Jason,\n\nThanks for sending the report. I've reviewed it and would like to discuss the customer acquisition numbers and the product roadmap. How about a call on Friday at 10:00 AM EST?\n\nBest,\nKevin"
+    },
+    "metadata": {
+      "tone": "professional_friendly",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_004",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "sophia.g@startupco.com",
+      "to": "michael@ourcompany.com",
+      "subject": "Partnership check-in and planning",
+      "body": "Hi Michael,\n\nHope you're doing well. I wanted to touch base and schedule a call to review our partnership progress and plan for the next quarter. Are you available next week?"
+    },
+    "intent": "propose specific times, confirm agenda topics",
+    "reply": {
+      "subject": "Re: Partnership check-in and planning",
+      "body": "Hi Sophia,\n\nI'm doing great, thanks! I'd love to catch up and discuss the partnership. How about Tuesday or Thursday of next week? I'd like to cover the sales performance and the upcoming product releases.\n\nLooking forward to it.\n\nBest,\nMichael"
+    },
+    "metadata": {
+      "tone": "friendly_professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_005",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "oliver.b@financeco.com",
+      "to": "daniel@ourcompany.com",
+      "subject": "Quarterly business review and planning",
+      "body": "Hi Daniel,\n\nAs we approach the end of the quarter, I'd like to schedule a call to review our business performance and plan for the next quarter. I've attached the latest financial report.\n\nPlease let me know your availability."
+    },
+    "intent": "propose specific times, confirm agenda topics",
+    "reply": {
+      "subject": "Re: Quarterly business review and planning",
+      "body": "Hi Oliver,\n\nThanks for sending the report. I've reviewed it and would like to discuss the revenue growth and the expense management. How about a call on Monday at 2:00 PM EST or Wednesday at 10:00 AM EST?\n\nBest,\nDaniel"
+    },
+    "metadata": {
+      "tone": "professional_formal",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_006",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "ava.w@marketingco.com",
+      "to": "chris@ourcompany.com",
+      "subject": "Partnership review and strategy session",
+      "body": "Hi Chris,\n\nIt's time for our quarterly partnership review. I'd love to schedule a call to discuss our progress, challenges, and plan for the next quarter. I've attached the latest marketing report.\n\nPlease let me know your availability and any topics you'd like to cover."
+    },
+    "intent": "propose specific times, confirm agenda topics",
+    "reply": {
+      "subject": "Re: Partnership review and strategy session",
+      "body": "Hi Ava,\n\nThanks for sending the report. I've reviewed it and would like to discuss the campaign performance, customer engagement, and the upcoming product launches. How about a call on Thursday at 11:00 AM EST?\n\nI'd also like to add a discussion on the content calendar and the social media strategy.\n\nLooking forward to it.\n\nBest,\nChris"
+    },
+    "metadata": {
+      "tone": "professional_friendly",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_007",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "lisa@team.com",
+      "to": "dev-team@ourcompany.com",
+      "subject": "Cancelling tomorrow's standup",
+      "body": "Hey team,\n\nI need to cancel tomorrow's standup \u2014 I have a conflict with an all-hands meeting that just got scheduled. Can we do async updates instead? Just drop your updates in the #standup Slack channel by 10am.\n\nSorry for the short notice.\n\nLisa"
+    },
+    "intent": "acknowledge cancellation, confirm async format, provide update",
+    "reply": {
+      "subject": "Re: Cancelling tomorrow's standup",
+      "body": "Hey Lisa,\n\nNo worries, async works perfectly. I'll post my update in #standup by 10am.\n\nQuick heads up: I'll flag in my update that the API migration is blocked on the DevOps ticket \u2014 might need your input on priority when you're free.\n\nThanks,\nAlex"
+    },
+    "metadata": {
+      "tone": "casual_professional",
+      "urgency": "low",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "mt_008",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "emily@marketingdept.com",
+      "to": "product-team@ourcompany.com",
+      "subject": "Rescheduling today's review",
+      "body": "Hi team,\n\nI need to reschedule today's review for next Thursday. Can we just post our updates on the shared doc instead? Sorry for the change.\n\nEmily"
+    },
+    "intent": "acknowledge reschedule, confirm async format, provide update",
+    "reply": {
+      "subject": "Re: Rescheduling today's review",
+      "body": "Hi Emily,\n\nThat works for me. I'll make sure to update the doc by EOD today.\n\nBest, Ryan"
+    },
+    "metadata": {
+      "tone": "polite_professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_009",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "david@sales-team.com",
+      "to": "dev-team@ourcompany.com",
+      "subject": "Postponing the demo",
+      "body": "Hey dev team,\n\nI'm postponing the demo with the new client to next week. Can we do a written update on the project status instead of a call? Just send it to me by Friday.\n\nThanks, David"
+    },
+    "intent": "acknowledge postponement, confirm async format, provide update",
+    "reply": {
+      "subject": "Re: Postponing the demo",
+      "body": "Hi David,\n\nNo problem, I'll send over the update by Friday. I'll also include some feedback on the UI design.\n\nBest, Chris"
+    },
+    "metadata": {
+      "tone": "casual_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_010",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "sophia@hrdept.com",
+      "to": "management-team@ourcompany.com",
+      "subject": "Changing the meeting time",
+      "body": "Hello team,\n\nI need to change the meeting time to 2pm today. Can we just send in our reports beforehand and discuss asynchronously? Sorry for the short notice.\n\nSophia"
+    },
+    "intent": "acknowledge change, confirm async format, provide update",
+    "reply": {
+      "subject": "Re: Changing the meeting time",
+      "body": "Hi Sophia,\n\nAlright, I'll send in my report ASAP. I've also attached some additional info that might be helpful for discussion.\n\nThanks, Michael"
+    },
+    "metadata": {
+      "tone": "polite_professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_011",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "jackson@design-team.com",
+      "to": "product-team@ourcompany.com",
+      "subject": "Skipping the weekly meeting",
+      "body": "Hey product team,\n\nI'm going to skip the weekly meeting today. Instead, I'll post my design updates on the shared drive. Let me know if you have any feedback.\n\nJackson"
+    },
+    "intent": "acknowledge skipped meeting, confirm async format, provide update",
+    "reply": {
+      "subject": "Re: Skipping the weekly meeting",
+      "body": "Hi Jackson,\n\nSounds good to me. I'll take a look at the updates and provide feedback by tomorrow.\n\nBest, Olivia"
+    },
+    "metadata": {
+      "tone": "casual_professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_012",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "ethan@finance-team.com",
+      "to": "executive-team@ourcompany.com",
+      "subject": "Adjusting the quarterly review",
+      "body": "Hello executive team,\n\nI'm adjusting the quarterly review schedule to accommodate the new budget meeting. Can we do a written summary instead of a presentation? Please submit your reports by the end of the week.\n\nEthan"
+    },
+    "intent": "acknowledge adjustment, confirm async format, provide update",
+    "reply": {
+      "subject": "Re: Adjusting the quarterly review",
+      "body": "Hi Ethan,\n\nThat's fine with me. I'll make sure to submit my report on time. I've also included some projections for the next quarter that you might find useful.\n\nThanks, Daniel"
+    },
+    "metadata": {
+      "tone": "formal_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_013",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "cto@startup.io",
+      "to": "sales@ourcompany.com",
+      "subject": "Demo request \u2014 enterprise plan",
+      "body": "Hi,\n\nWe're evaluating tools for our engineering team (about 50 developers). Could you set up a demo of your enterprise plan? We'd want to see SSO integration, audit logs, and the API.\n\nAnytime next week works. Our team is in Pacific time.\n\nThanks,\nJames\nCTO, Startup.io"
+    },
+    "intent": "confirm demo, propose times in their timezone, set expectations",
+    "reply": {
+      "subject": "Re: Demo request \u2014 enterprise plan",
+      "body": "Hi James,\n\nThanks for your interest! I'd be happy to set up a demo tailored to your needs.\n\nHere are some available slots (all Pacific time):\n\n- Tuesday 11:00 AM \u2013 12:00 PM\n- Thursday 2:00 PM \u2013 3:00 PM\n- Friday 10:00 AM \u2013 11:00 AM\n\nThe demo will cover SSO integration, audit logs, and API access as you mentioned. I'll also walk through our team management features since those are popular with engineering teams your size.\n\nPlease let me know which time works, and feel free to invite anyone else from your team who should join.\n\nBest regards,\nSales Team"
+    },
+    "metadata": {
+      "tone": "professional_enthusiastic",
+      "urgency": "medium",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "mt_014",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "ceo@techfirm.com",
+      "to": "support@ourcompany.com",
+      "subject": "Demo request for our marketing team",
+      "body": "Hi,\n\nWe're looking into tools for our marketing team (about 20 members). Could you set up a demo of your premium plan? We'd want to see customization options, analytics, and the mobile app.\n\nAnytime this week works. Our team is in Eastern time.\n\nThanks,\nEmily\nCEO, Techfirm"
+    },
+    "intent": "confirm demo, propose times in their timezone, set expectations",
+    "reply": {
+      "subject": "Re: Demo request for our marketing team",
+      "body": "Hi Emily,\n\nThanks for considering our tool! I'd be happy to set up a demo tailored to your marketing team's needs.\n\nHere are some available slots (all Eastern time):\n\n- Monday 10:00 AM \u2013 11:00 AM\n- Wednesday 3:00 PM \u2013 4:00 PM\n\nThe demo will cover customization options, analytics, and mobile app access as you mentioned. I'll also cover our content management features.\n\nPlease let me know which time works, and feel free to invite anyone else from your team who should join.\n\nBest regards,\nSales Team"
+    },
+    "metadata": {
+      "tone": "professional_friendly",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_015",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "founder@startupxyz.com",
+      "to": "info@ourcompany.com",
+      "subject": "Custom demo request for Startup XYZ",
+      "body": "Hi,\n\nWe're evaluating tools for our small team (about 5 developers). Could you set up a custom demo of your business plan? We'd want to see API access, user management, and integration with our existing tools.\n\nWe're available anytime next week. Our team is in Central time.\n\nThanks,\nDavid\nFounder, Startup XYZ"
+    },
+    "intent": "confirm demo, propose times in their timezone, set expectations",
+    "reply": {
+      "subject": "Re: Custom demo request for Startup XYZ",
+      "body": "Hi David,\n\nThanks for your interest in our tool! I'd be happy to set up a custom demo tailored to your team's needs.\n\nHere are some available slots (all Central time):\n\n- Tuesday 2:00 PM \u2013 3:30 PM\n- Friday 11:00 AM \u2013 12:30 PM\n\nThe demo will cover API access, user management, and integration with your existing tools as you mentioned. I'll also walk through our security features and provide a Q&A session.\n\nPlease let me know which time works, and feel free to invite anyone else from your team who should join.\n\nBest regards,\nSales Team"
+    },
+    "metadata": {
+      "tone": "professional_enthusiastic",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_016",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "itdirector@corporationabc.com",
+      "to": "sales@ourcompany.com",
+      "subject": "Enterprise demo request for Corporation ABC",
+      "body": "Hi,\n\nWe're looking into tools for our IT department (about 100 employees). Could you set up a demo of your enterprise plan? We'd want to see SSO integration, audit logs, and team management features.\n\nWe're available anytime after March 15th. Our team is in Mountain time.\n\nThanks,\nMichael\nIT Director, Corporation ABC"
+    },
+    "intent": "confirm demo, propose times in their timezone, set expectations",
+    "reply": {
+      "subject": "Re: Enterprise demo request for Corporation ABC",
+      "body": "Hi Michael,\n\nThanks for considering our tool! I'd be happy to set up a demo tailored to your IT department's needs.\n\nHere are some available slots (all Mountain time):\n\n- March 17th 10:00 AM \u2013 11:30 AM\n- March 22nd 2:00 PM \u2013 3:30 PM\n\nThe demo will cover SSO integration, audit logs, and team management features as you mentioned. I'll also cover our data analytics and reporting features.\n\nPlease let me know which time works, and feel free to invite anyone else from your team who should join.\n\nBest regards,\nSales Team"
+    },
+    "metadata": {
+      "tone": "professional_formal",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_017",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "coo@scaleupinc.com",
+      "to": "support@ourcompany.com",
+      "subject": "Custom demo request for ScaleUp Inc.",
+      "body": "Hi,\n\nWe're evaluating tools for our operations team (about 15 members). Could you set up a custom demo of your premium plan? We'd want to see workflow automation, reporting, and integration with our existing tools.\n\nWe're available anytime this week. Our team is in Pacific time.\n\nThanks,\nSarah\nCOO, ScaleUp Inc."
+    },
+    "intent": "confirm demo, propose times in their timezone, set expectations",
+    "reply": {
+      "subject": "Re: Custom demo request for ScaleUp Inc.",
+      "body": "Hi Sarah,\n\nThanks for your interest in our tool! I'd be happy to set up a custom demo tailored to your operations team's needs.\n\nHere are some available slots (all Pacific time):\n\n- Monday 11:00 AM \u2013 12:00 PM\n- Thursday 3:00 PM \u2013 4:00 PM\n\nThe demo will cover workflow automation, reporting, and integration with your existing tools as you mentioned. I'll also walk through our customer support features and provide a Q&A session.\n\nPlease let me know which time works, and feel free to invite anyone else from your team who should join.\n\nBest regards,\nSales Team"
+    },
+    "metadata": {
+      "tone": "professional_friendly",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "mt_018",
+    "category": "meeting",
+    "incoming_email": {
+      "from": "cfo@financeco.com",
+      "to": "info@ourcompany.com",
+      "subject": "Demo request for FinanceCo",
+      "body": "Hi,\n\nWe're looking into tools for our finance team (about 10 members). Could you set up a demo of your business plan? We'd want to see budgeting features, financial reporting, and API access.\n\nWe're available anytime after April 1st. Our team is in Eastern time.\n\nThanks,\nJohn\nCFO, FinanceCo"
+    },
+    "intent": "confirm demo, propose times in their timezone, set expectations",
+    "reply": {
+      "subject": "Re: Demo request for FinanceCo",
+      "body": "Hi John,\n\nThanks for considering our tool! I'd be happy to set up a demo tailored to your finance team's needs.\n\nHere are some available slots (all Eastern time):\n\n- April 3rd 10:00 AM \u2013 11:30 AM\n- April 5th 2:00 PM \u2013 3:30 PM\n\nThe demo will cover budgeting features, financial reporting, and API access as you mentioned. I'll also cover our security and compliance features.\n\nPlease let me know which time works, and feel free to invite anyone else from your team who should join.\n\nBest regards,\nSales Team"
+    },
+    "metadata": {
+      "tone": "professional_enthusiastic",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_001",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "pm@company.com",
+      "to": "engineering@company.com",
+      "subject": "Status update needed: Auth module",
+      "body": "Hi team,\n\nThe exec review is next Monday. I need a status update on the auth module by EOD Friday. Specifically:\n\n1. Current progress (% complete)\n2. Any blockers\n3. Revised timeline if needed\n\nPlease keep it concise \u2014 I'll be compiling updates from all teams.\n\nThanks,\nPriya"
+    },
+    "intent": "provide concise status with progress %, mention one blocker, confirm timeline",
+    "reply": {
+      "subject": "Re: Status update needed: Auth module",
+      "body": "Hi Priya,\n\nHere's the auth module status:\n\n1. **Progress**: ~75% complete. Core OAuth2 flow is working. SSO integration is in testing.\n\n2. **Blocker**: We're waiting on the identity provider to whitelist our staging environment. I've followed up with them \u2014 expecting resolution by Wednesday.\n\n3. **Timeline**: Still on track for the original March 15 deadline, assuming the blocker is resolved this week. If it slips, we'd need 3-4 extra days.\n\nLet me know if you need more detail for the exec review.\n\nBest,\nAlex"
+    },
+    "metadata": {
+      "tone": "concise_professional",
+      "urgency": "medium",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "pu_002",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "david@techcorp.com",
+      "to": "devteam@techcorp.com",
+      "subject": "Project Update Required: Payment Gateway",
+      "body": "Hi team,\n\nOur product launch is scheduled for next Thursday. I need a brief update on the payment gateway integration by tomorrow. Please provide:\n\n1. Current status\n2. Any issues\n3. Confirmation of the deadline\n\nThanks,\nDavid"
+    },
+    "intent": "provide brief status with current issues, confirm timeline",
+    "reply": {
+      "subject": "Re: Project Update Required: Payment Gateway",
+      "body": "Hi David,\n\nThe payment gateway integration is ~90% complete. We're experiencing issues with the sandbox environment. I've contacted the provider, and they're investigating. We're still on track for the deadline, but I'll keep you updated.\n\nBest,\nEthan"
+    },
+    "metadata": {
+      "tone": "concise_professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_003",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "samantha@novasoft.com",
+      "to": "engineering@novasoft.com",
+      "subject": "Status Update Needed: UI Redesign",
+      "body": "Hi engineers,\n\nThe client review is next week. I need a detailed update on the UI redesign project by EOD today. Please include:\n\n1. Progress percentage\n2. List of completed tasks\n3. Revised timeline if necessary\n\nThanks,\nSamantha"
+    },
+    "intent": "provide detailed status with progress percentage, list completed tasks, confirm timeline",
+    "reply": {
+      "subject": "Re: Status Update Needed: UI Redesign",
+      "body": "Hi Samantha,\n\nThe UI redesign project is ~60% complete. We've finished the wireframing and are currently working on the high-fidelity prototypes. However, we're experiencing delays due to the unavailability of the design team. I've revised the timeline, and we'll need an additional week to complete the project.\n\nBest,\nLiam"
+    },
+    "metadata": {
+      "tone": "detailed_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_004",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "emily@apexsys.com",
+      "to": "development@apexsys.com",
+      "subject": "Project Status: Machine Learning Model",
+      "body": "Hi team,\n\nI need a brief update on the machine learning model project. Please provide the current status, any blockers, and confirmation of the deadline by tomorrow.\n\nThanks,\nEmily"
+    },
+    "intent": "provide brief status with blockers, confirm timeline",
+    "reply": {
+      "subject": "Re: Project Status: Machine Learning Model",
+      "body": "Hi Emily,\n\nThe machine learning model project is ~80% complete. We're experiencing issues with data quality, but we're working on resolving it. We're still on track to meet the deadline, but I'll keep you updated on any changes.\n\nBest,\nJackson"
+    },
+    "metadata": {
+      "tone": "concise_professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_005",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "oliver@omnitech.com",
+      "to": "it@omnitech.com",
+      "subject": "Status Update Required: Server Migration",
+      "body": "Hi IT team,\n\nOur server migration project is ongoing. I need a detailed update by EOD Friday, including:\n\n1. Current progress\n2. List of completed tasks\n3. Revised timeline if necessary\n\nThanks,\nOliver"
+    },
+    "intent": "provide detailed status with progress, list completed tasks, confirm timeline",
+    "reply": {
+      "subject": "Re: Status Update Required: Server Migration",
+      "body": "Hi Oliver,\n\nThe server migration project is ~70% complete. We've finished the assessment phase and are currently working on the migration process. However, we're experiencing delays due to the unavailability of the necessary resources. I've revised the timeline, and we'll need an additional two weeks to complete the project.\n\nBest,\nNoah"
+    },
+    "metadata": {
+      "tone": "detailed_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_006",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "ava@pulsardev.com",
+      "to": "devteam@pulsardev.com",
+      "subject": "Project Update: Web Application",
+      "body": "Hi team,\n\nI need a brief update on the web application project. Please provide the current status, any issues, and confirmation of the deadline by tomorrow.\n\nThanks,\nAva"
+    },
+    "intent": "provide brief status with issues, confirm timeline",
+    "reply": {
+      "subject": "Re: Project Update: Web Application",
+      "body": "Hi Ava,\n\nThe web application project is ~85% complete. We're experiencing some minor issues with the UI, but we're working on resolving them. We're still on track to meet the deadline. I'll keep you updated on any changes.\n\nBest,\nJulian"
+    },
+    "metadata": {
+      "tone": "concise_professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_007",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "vp-product@company.com",
+      "to": "team-leads@company.com",
+      "subject": "Launch date moved \u2014 please adjust plans",
+      "body": "Team,\n\nThe board has moved our product launch from April 1 to March 15. I know this is tight. Please review your team's deliverables and let me know by tomorrow:\n\n- What can be delivered by March 15\n- What needs to be descoped\n- Any additional resources needed\n\nWe'll discuss in Thursday's leads meeting.\n\nRegards,\nAmara"
+    },
+    "intent": "acknowledge the change, list what's feasible and what to descope, request one additional resource",
+    "reply": {
+      "subject": "Re: Launch date moved \u2014 please adjust plans",
+      "body": "Hi Amara,\n\nUnderstood \u2014 tight but doable with some adjustments. Here's my assessment:\n\n**Can deliver by March 15:**\n- Core user flows (registration, dashboard, settings)\n- Payment integration\n- Basic analytics dashboard\n\n**Recommend descoping to post-launch:**\n- Advanced reporting (adds ~2 weeks)\n- Multi-language support (adds ~1 week)\n\n**Resource request:**\n- One additional frontend developer for the next 3 weeks would let us keep advanced reporting in scope. If that's not possible, we'll descope it cleanly.\n\nHappy to discuss details in Thursday's meeting.\n\nBest,\nAlex"
+    },
+    "metadata": {
+      "tone": "direct_professional",
+      "urgency": "high",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "pu_008",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "director-marketing@pulsecorp.com",
+      "to": "project-managers@pulsecorp.com",
+      "subject": "Campaign timeline adjustment due to budget reallocation",
+      "body": "Team, our Q2 marketing campaign timeline has been adjusted from starting on May 10 to April 20 due to budget reallocations. Please review and adjust your plans accordingly. We need to know by the end of the week what can be delivered on the new timeline and what adjustments are necessary."
+    },
+    "intent": "acknowledge the timeline change, propose adjustments, and request additional budget",
+    "reply": {
+      "subject": "Re: Campaign timeline adjustment due to budget reallocation",
+      "body": "Hi Director of Marketing, understood the necessity of the timeline adjustment. Given the new start date of April 20, we can deliver the social media campaign and influencer partnerships as planned. However, to meet the accelerated timeline, we recommend descoping the comprehensive market research to focus on immediate campaign execution. An additional $10,000 in budget would be needed to outsource some tasks and meet the original scope."
+    },
+    "metadata": {
+      "tone": "professional_collaborative",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_009",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "cto@techverse.com",
+      "to": "development-team@techverse.com",
+      "subject": "Update on Project Atlas: New Deadline and Scope Adjustments",
+      "body": "Development Team, due to recent strategic shifts, Project Atlas's deadline has been moved from June 30 to May 25. We need a detailed breakdown of what can be realistically achieved by the new deadline, including any necessary scope adjustments to ensure we meet our commitments."
+    },
+    "intent": "confirm understanding of the new deadline, outline achievable scope, and request clarification on priorities",
+    "reply": {
+      "subject": "Re: Update on Project Atlas: New Deadline and Scope Adjustments",
+      "body": "Hi CTO, we understand the urgency and strategic importance of adjusting Project Atlas's timeline. Given the new deadline of May 25, we can ensure the completion of core functionalities and basic UI. However, to meet the new timeline without compromising quality, we suggest focusing on the most critical features and deferring some secondary aspects until post-launch. Could we get clarification on the top priorities for the project to ensure alignment with the new strategy?"
+    },
+    "metadata": {
+      "tone": "direct_professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_010",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "vp-sales@apexinc.com",
+      "to": "sales-team@apexinc.com",
+      "subject": "Sales Strategy Realignment and Quota Adjustments",
+      "body": "Sales Team, to better align with our corporate strategy and market trends, we're adjusting our sales approach and quotas effective immediately. The new sales quotas have been increased by 15%, and we expect a detailed plan of action from each of you on how to achieve these new targets by the end of the week."
+    },
+    "intent": "acknowledge the realignment, commit to new targets, and request sales support tools",
+    "reply": {
+      "subject": "Re: Sales Strategy Realignment and Quota Adjustments",
+      "body": "Hi VP of Sales, thank you for the update on our sales strategy and the new quotas. We're committed to meeting the 15% increase in sales targets. To support this effort, we believe it would be beneficial to have updated sales support materials and potentially additional training on the new approach. Specifically, we're requesting access to enhanced CRM analytics to better track and manage our leads."
+    },
+    "metadata": {
+      "tone": "responsive_positive",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_011",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "product-owner@novainc.com",
+      "to": "development-team@novainc.com",
+      "subject": "Critical Update: Sprint Goals and Timelines",
+      "body": "Development Team, due to recent feedback from our beta testers, we're adjusting the current sprint goals to prioritize bug fixes and UI enhancements. The sprint deadline remains on March 22, but we need a reassessment of what can be realistically delivered within this timeframe, focusing on quality and user experience."
+    },
+    "intent": "confirm the adjusted sprint goals, outline deliverables, and suggest a minor timeline extension",
+    "reply": {
+      "subject": "Re: Critical Update: Sprint Goals and Timelines",
+      "body": "Hi Product Owner, we've reviewed the adjusted sprint goals focusing on bug fixes and UI improvements. We can deliver a significant reduction in bugs and implement key UI changes by March 22. However, to ensure the highest quality and fully meet the new goals, we suggest considering a one-week extension to the sprint. This would allow us to not only meet but exceed the current expectations, providing a better product to our users."
+    },
+    "metadata": {
+      "tone": "collaborative_solution_oriented",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "pu_012",
+    "category": "project_update",
+    "incoming_email": {
+      "from": "ceo@elevatecorp.com",
+      "to": "leadership-team@elevatecorp.com",
+      "subject": "Strategic Pivot and Operational Adjustments",
+      "body": "Leadership Team, as part of our strategic review, we've decided to pivot our focus towards emerging markets. This shift requires operational adjustments across all departments. We need each of you to provide a comprehensive plan by next Friday detailing how your department will adapt to this new strategy, including any necessary changes in personnel, processes, and budget allocations."
+    },
+    "intent": "acknowledge the pivot, propose operational adjustments, and request strategic guidance",
+    "reply": {
+      "subject": "Re: Strategic Pivot and Operational Adjustments",
+      "body": "Hi CEO, we appreciate the vision and the proactive step to pivot towards emerging markets. To support this strategic shift, we plan to realign our marketing efforts, enhance our product offerings to better suit these markets, and adjust our supply chain logistics. For a successful implementation, we would appreciate additional guidance on the key performance indicators (KPIs) for this new strategy and any specific operational benchmarks we should aim to achieve in the short and long term."
+    },
+    "metadata": {
+      "tone": "strategic_adaptive",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_001",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "angry.customer@email.com",
+      "to": "complaints@ourcompany.com",
+      "subject": "TERRIBLE customer service experience",
+      "body": "I am absolutely furious. I've been on hold for 45 minutes, got transferred 3 times, and NOBODY could help me with my billing issue. Your agent was rude and dismissive.\n\nThis is the worst customer service I've ever experienced. I'm considering switching to your competitor.\n\nFix this NOW or I'm leaving.\n\nRegards,\nRobert"
+    },
+    "intent": "de-escalate, sincerely apologize, offer concrete resolution, provide direct contact",
+    "reply": {
+      "subject": "Re: TERRIBLE customer service experience",
+      "body": "Hi Robert,\n\nI'm truly sorry for what you went through. Being transferred multiple times and dealing with a dismissive agent is completely unacceptable, and I understand your frustration.\n\nHere's what I'm doing to make this right:\n\n1. I've personally reviewed your billing issue and corrected it. You should see the adjustment on your next statement.\n\n2. I've applied a $25 service credit to your account as an apology for the wasted time.\n\n3. I've flagged the interaction for our quality team so we can address the behavior you experienced.\n\nIf you need anything else, you can reach me directly at sarah.manager@ourcompany.com \u2014 no hold times, no transfers.\n\nYou deserve better service than what you received, and I want to earn back your trust.\n\nSincerely,\nSarah, Customer Experience Manager"
+    },
+    "metadata": {
+      "tone": "empathetic_de-escalation",
+      "urgency": "critical",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "ch_002",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "frustrated.client@email.com",
+      "to": "support@ourcompany.com",
+      "subject": "UNACCEPTABLE experience with order #1234",
+      "body": "I've been trying to get help with my order for a week now. The agent I spoke to on the phone was unhelpful and didn't resolve my issue. I'm extremely disappointed in the service I've received.\n\nI demand a resolution to this problem immediately.\n\nSincerely,\nEmily"
+    },
+    "intent": "de-escalate, empathize, provide solution, offer direct contact",
+    "reply": {
+      "subject": "Re: UNACCEPTABLE experience with order #1234",
+      "body": "Hi Emily,\n\nI apologize sincerely for the frustration and disappointment you've experienced with your order. I understand how important it is to receive helpful and timely support.\n\nI've personally looked into your order and I'm taking immediate action to correct the issue. You will receive a replacement order within the next 3-5 business days.\n\nPlease feel free to contact me directly at michael.support@ourcompany.com if you have any further questions or concerns.\n\nThank you for bringing this to my attention, and I hope to regain your trust in our company.\n\nBest regards,\nMichael"
+    },
+    "metadata": {
+      "tone": "empathetic_resolution",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_003",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "disappointed.customer@email.com",
+      "to": "complaints@ourcompany.com",
+      "subject": "Poor service on 02/10/2023",
+      "body": "I visited your store on 02/10/2023 and had a very poor experience. The staff seemed uninterested in helping me and I left without making a purchase. I've been a loyal customer for years, but this experience has made me question my loyalty.\n\nI hope you can do something to address this issue.\n\nRegards,\nDavid"
+    },
+    "intent": "de-escalate, apologize, offer solution, provide direct contact",
+    "reply": {
+      "subject": "Re: Poor service on 02/10/2023",
+      "body": "Hi David,\n\nI'm so sorry to hear that you had a disappointing experience at our store. I appreciate your loyalty and value your feedback.\n\nI've shared your concerns with the store manager, and we're taking steps to ensure our staff provides better service. As a gesture of goodwill, I'd like to offer you a 10% discount on your next purchase.\n\nIf you have any further concerns or questions, please don't hesitate to contact me directly at sophia.customerservice@ourcompany.com.\n\nThank you for giving us the opportunity to make things right.\n\nBest regards,\nSophia"
+    },
+    "metadata": {
+      "tone": "sincere_apology",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_004",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "angry.client@email.com",
+      "to": "complaints@ourcompany.com",
+      "subject": "Unresolved issue with order #5678",
+      "body": "I've been trying to get help with my order for months. I've spoken to multiple agents and nobody has been able to resolve my issue. I'm fed up with the lack of service and I'm considering taking my business elsewhere.\n\nFix this NOW.\n\nSincerely,\nJames"
+    },
+    "intent": "de-escalate, empathize, provide concrete resolution, offer direct contact",
+    "reply": {
+      "subject": "Re: Unresolved issue with order #5678",
+      "body": "Hi James,\n\nI apologize for the frustration and disappointment you've experienced with your order. I understand how frustrating it must be to deal with multiple agents without a resolution.\n\nI've personally reviewed your case and I'm taking immediate action to resolve the issue. I've escalated your case to our specialized team, and they will contact you within the next 24 hours to provide a solution.\n\nIn the meantime, I've applied a $50 service credit to your account as a gesture of goodwill.\n\nPlease feel free to contact me directly at tom.customerexperience@ourcompany.com if you have any further questions or concerns.\n\nThank you for your patience and understanding.\n\nBest regards,\nTom"
+    },
+    "metadata": {
+      "tone": "empathetic_resolution",
+      "urgency": "critical",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_005",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "unhappy.customer@email.com",
+      "to": "feedback@ourcompany.com",
+      "subject": "Disappointing experience with product",
+      "body": "I purchased one of your products last week, but it didn't meet my expectations. The quality was poor and it didn't perform as advertised. I'm extremely disappointed in the product and the service I received.\n\nI hope you can do something to improve your products and service.\n\nRegards,\nRachel"
+    },
+    "intent": "de-escalate, empathize, offer solution, provide direct contact",
+    "reply": {
+      "subject": "Re: Disappointing experience with product",
+      "body": "Hi Rachel,\n\nI'm sorry to hear that our product didn't meet your expectations. I appreciate your feedback and understand your disappointment.\n\nI've shared your concerns with our product development team, and we're taking steps to improve the quality and performance of our products.\n\nAs a gesture of goodwill, I'd like to offer you a full refund for the product. Please let me know if there's anything else I can do to make things right.\n\nIf you have any further questions or concerns, please don't hesitate to contact me directly at laura.productsupport@ourcompany.com.\n\nThank you for your feedback and for giving us the opportunity to improve.\n\nBest regards,\nLaura"
+    },
+    "metadata": {
+      "tone": "sincere_apology",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_006",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "fedup.customer@email.com",
+      "to": "complaints@ourcompany.com",
+      "subject": "TERRIBLE experience with order #9012",
+      "body": "I've been trying to get help with my order for weeks. I've spoken to multiple agents, and nobody has been able to resolve my issue. I'm fed up with the lack of service and I'm considering taking my business elsewhere.\n\nFix this NOW or I'm leaving.\n\nSincerely,\nKevin"
+    },
+    "intent": "de-escalate, empathize, provide concrete resolution, offer direct contact",
+    "reply": {
+      "subject": "Re: TERRIBLE experience with order #9012",
+      "body": "Hi Kevin,\n\nI apologize sincerely for the frustration and disappointment you've experienced with your order. I understand how frustrating it must be to deal with multiple agents without a resolution.\n\nI've personally reviewed your case and I'm taking immediate action to resolve the issue. I've escalated your case to our specialized team, and they will contact you within the next 24 hours to provide a solution.\n\nIn the meantime, I've applied a $100 service credit to your account as a gesture of goodwill.\n\nPlease feel free to contact me directly at amanda.customerexperience@ourcompany.com if you have any further questions or concerns.\n\nThank you for your patience and understanding, and I hope to regain your trust in our company.\n\nBest regards,\nAmanda"
+    },
+    "metadata": {
+      "tone": "empathetic_resolution",
+      "urgency": "critical",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_007",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "business.client@corp.com",
+      "to": "account-manager@vendor.com",
+      "subject": "Missed SLA \u2014 3rd time this quarter",
+      "body": "Hi,\n\nYour platform had 2 hours of downtime yesterday, bringing our total to 8 hours this quarter. Our SLA guarantees 99.9% uptime. We're at 99.1%.\n\nThis is affecting our business. We need:\n1. Root cause analysis\n2. SLA credit\n3. A plan to prevent recurrence\n\nPlease respond by EOD.\n\nMark, VP Engineering"
+    },
+    "intent": "acknowledge SLA breach, commit to root cause analysis, confirm credit, outline prevention plan",
+    "reply": {
+      "subject": "Re: Missed SLA \u2014 3rd time this quarter",
+      "body": "Hi Mark,\n\nYou're right, and I take full responsibility. Three incidents this quarter is unacceptable. Here's where we are:\n\n**Root Cause**: Yesterday's outage was caused by a database failover that didn't trigger correctly. The previous incidents were related to capacity planning gaps during peak traffic.\n\n**SLA Credit**: I've already initiated the credit process. Based on our agreement, you'll receive a 15% credit on this quarter's invoice. You'll see this on your next billing cycle.\n\n**Prevention Plan**:\n- We've added redundant failover checks (effective immediately)\n- Capacity auto-scaling thresholds have been lowered by 30%\n- Your account will be moved to our priority infrastructure tier at no additional cost\n- I'll provide weekly stability reports for the next 8 weeks\n\nI'd also like to schedule a 30-minute call to walk through the technical details. Would tomorrow work?\n\nBest regards,\nJamie, Director of Customer Success"
+    },
+    "metadata": {
+      "tone": "accountable_professional",
+      "urgency": "critical",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "ch_008",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "samantha.ceo@techfirm.io",
+      "to": "success.manager@cloudservices.net",
+      "subject": "Uptime Concerns - 5th Incident this Year",
+      "body": "Hello,\n\nOur monitoring tools indicate your platform experienced 3 hours of downtime last night, totaling 12 hours of downtime this year. Our SLA requires 99.95% uptime, but we're currently at 99.5%.\n\nThis impacts our operations significantly. We require:\n1. Immediate root cause analysis\n2. Compensation for the breach\n3. A comprehensive plan to prevent future occurrences\n\nPlease address this by tomorrow.\n\nSamantha, CEO"
+    },
+    "intent": "acknowledge SLA breach, commit to root cause analysis, confirm compensation, outline prevention plan",
+    "reply": {
+      "subject": "Re: Uptime Concerns - 5th Incident this Year",
+      "body": "Hi Samantha,\n\nI apologize for the recent downtime. Upon investigation, we found a software bug causing the issue. We're taking immediate action:\n\n**Root Cause**: The bug has been identified and a patch is being implemented.\n\n**Compensation**: You'll receive a 20% credit on your next invoice, as per our SLA agreement.\n\n**Prevention Plan**:\n- Enhanced testing protocols are being introduced\n- Additional monitoring tools will be deployed\n- Regular system audits will be conducted\n\nI'd like to discuss the details further over a call. Is next week suitable?\n\nBest regards,\nEmily, Customer Success Manager"
+    },
+    "metadata": {
+      "tone": "accountable_professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_009",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "david.it@financialservices.co",
+      "to": "support.team@datcenter.com",
+      "subject": "SLA Violation - Downtime on January 10th",
+      "body": "Dear Support Team,\n\nOn January 10th, our services were down for 2 hours due to issues with your data center. This brings our total downtime to 6 hours this quarter, violating our SLA of 99.9% uptime.\n\nWe need:\n1. A detailed analysis of the cause\n2. A credit on our account as per the SLA\n3. Measures to prevent such incidents\n\nLooking forward to your prompt response.\n\nDavid, IT Manager"
+    },
+    "intent": "acknowledge SLA breach, commit to root cause analysis, confirm credit, outline prevention plan",
+    "reply": {
+      "subject": "Re: SLA Violation - Downtime on January 10th",
+      "body": "Hi David,\n\nSorry for the inconvenience. The issue was due to a power outage in one of our data centers. Here's our response:\n\n**Root Cause**: Backup generators failed to start, causing the downtime.\n\n**SLA Credit**: A 10% credit will be applied to your next invoice.\n\n**Prevention Plan**:\n- Backup generator systems are being upgraded\n- Additional power sources are being installed\n- Regular infrastructure audits will be performed\n\nI'm available for a call to discuss further if needed.\n\nBest regards,\nKevin, Support Manager"
+    },
+    "metadata": {
+      "tone": "apologetic_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_010",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "alex.cto@softwarecompany.org",
+      "to": "account.manager@hostingprovider.net",
+      "subject": "Repeated Downtime Issues",
+      "body": "Hi,\n\nWe've experienced 4 instances of downtime in the last month, totaling 8 hours. Our SLA guarantees 99.99% uptime, but we're currently at 99.2%.\n\nWe require:\n1. An immediate investigation into the causes\n2. Compensation for the breaches\n3. A plan to ensure high uptime going forward\n\nPlease respond ASAP.\n\nAlex, CTO"
+    },
+    "intent": "acknowledge SLA breach, commit to root cause analysis, confirm compensation, outline prevention plan",
+    "reply": {
+      "subject": "Re: Repeated Downtime Issues",
+      "body": "Hi Alex,\n\nI apologize for the repeated downtime. Our analysis shows that the issues were due to a combination of hardware failures and network congestion. Here's our plan:\n\n**Root Cause**: We're replacing the faulty hardware and optimizing our network configuration.\n\n**Compensation**: You'll receive a 25% credit on your next 3 invoices.\n\n**Prevention Plan**:\n- New hardware will be installed within the next week\n- Network configuration will be redesigned for better performance\n- Priority support will be provided for the next quarter\n\nLet's schedule a call to go over the details.\n\nBest regards,\nOlivia, Account Manager"
+    },
+    "metadata": {
+      "tone": "accountable_professional",
+      "urgency": "critical",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_011",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "julia.ops@e-commerce.site",
+      "to": "support.team@cloudprovider.io",
+      "subject": "Downtime on February 15th",
+      "body": "Hello Support Team,\n\nOur website was down for 1 hour on February 15th due to issues with your cloud services. This incident, combined with previous ones, puts our uptime at 99.5% for the quarter, below our SLA of 99.9%.\n\nWe need:\n1. A thorough analysis of what happened\n2. A credit for the downtime as per our SLA\n3. Actions to prevent future downtime\n\nThank you for your attention to this matter.\n\nJulia, Operations Manager"
+    },
+    "intent": "acknowledge SLA breach, commit to root cause analysis, confirm credit, outline prevention plan",
+    "reply": {
+      "subject": "Re: Downtime on February 15th",
+      "body": "Hi Julia,\n\nSorry for the downtime. Our investigation shows that a configuration error caused the issue. Here's how we're addressing it:\n\n**Root Cause**: The configuration error has been corrected, and additional checks are being implemented to prevent similar issues.\n\n**SLA Credit**: You'll receive a 12% credit on your next invoice, in line with our SLA agreement.\n\n**Prevention Plan**:\n- Enhanced configuration validation tools will be deployed\n- Regular account reviews will be conducted\n- Priority access to our support team will be provided for the next 3 months\n\nI'm available for a detailed discussion if needed.\n\nBest regards,\nRyan, Support Team"
+    },
+    "metadata": {
+      "tone": "professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_012",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "michael.dev@webdevelopment.com",
+      "to": "success.team@hostingcompany.com",
+      "subject": "SLA Breach - Request for Resolution",
+      "body": "Dear Success Team,\n\nOur monitoring shows that your hosting services were down for 2 hours yesterday, resulting in a total of 10 hours of downtime this year. Our SLA specifies 99.95% uptime, but we're currently at 99.3%.\n\nWe require:\n1. An urgent investigation into the cause\n2. Compensation as outlined in our SLA\n3. A concrete plan to prevent future breaches\n\nPlease address this matter promptly.\n\nMichael, Development Team"
+    },
+    "intent": "acknowledge SLA breach, commit to root cause analysis, confirm compensation, outline prevention plan",
+    "reply": {
+      "subject": "Re: SLA Breach - Request for Resolution",
+      "body": "Hi Michael,\n\nI apologize for the recent downtime. Our analysis indicates that a denial-of-service attack caused the issue. Here's our response:\n\n**Root Cause**: We're enhancing our security measures to prevent similar attacks.\n\n**Compensation**: A 30% credit will be applied to your next 2 invoices, as per our SLA.\n\n**Prevention Plan**:\n- Advanced security software will be installed\n- Regular security audits will be performed\n- Dedicated support will be provided for the next quarter\n\nLet's discuss the details over a call at your convenience.\n\nBest regards,\nAmanda, Success Team"
+    },
+    "metadata": {
+      "tone": "accountable_professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_013",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "user123@freemail.com",
+      "to": "feedback@app.com",
+      "subject": "Your new update ruined the app",
+      "body": "The latest update completely changed the interface and I can't find anything anymore. The old design was fine. Why do you keep changing things that work?\n\nPlease bring back the old layout or at least give us an option.\n\nA frustrated long-time user"
+    },
+    "intent": "acknowledge frustration, explain the reasoning behind changes, offer help navigating the new UI",
+    "reply": {
+      "subject": "Re: Your new update ruined the app",
+      "body": "Hi,\n\nThank you for your honest feedback \u2014 I completely understand the frustration of having your workflow disrupted.\n\nWe redesigned the interface based on feedback from user research, aiming to make common tasks faster. But I hear you that the transition is jarring, especially for long-time users who knew the old layout well.\n\nHere are a couple things that might help:\n- We have a quick 2-minute video walkthrough of the new layout: [link]\n- You can customize the sidebar to match your preferred workflow: Settings \u2192 Layout \u2192 Customize\n\nWe're also collecting feedback on the redesign through a survey \u2014 your input would genuinely help us improve: [link]\n\nI'm sorry for the disruption and appreciate your loyalty as a long-time user.\n\nBest,\nProduct Team"
+    },
+    "metadata": {
+      "tone": "understanding_helpful",
+      "urgency": "low",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "ch_014",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "jane.doe@example.net",
+      "to": "support@myapp.io",
+      "subject": "Disappointed with the latest changes",
+      "body": "I've been using your app for years, but the new update has made it difficult for me to navigate. I miss the old layout and wish you would have kept some of the original features. Can you please consider bringing them back?"
+    },
+    "intent": "acknowledge disappointment, explain the reasoning behind changes, offer assistance",
+    "reply": {
+      "subject": "Re: Disappointed with the latest changes",
+      "body": "Hi Jane,\n\nThank you for sharing your thoughts on the recent update. We understand that change can be difficult, and we're sorry to hear that the new layout isn't meeting your expectations.\n\nWe made these changes to improve the overall user experience, but we're always looking for ways to improve. If you'd like, we can provide a brief tutorial on the new features and help you get accustomed to the new design.\n\nBest,\nSupport Team"
+    },
+    "metadata": {
+      "tone": "empathetic_informative",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_015",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "mark.zuckerberg@fb.com",
+      "to": "devteam@socialmedia.com",
+      "subject": "New algorithm is causing issues",
+      "body": "The new algorithm update has caused a significant drop in engagement on my page. I understand that you're trying to improve the platform, but this change is hurting my business. Can you please look into this and consider making some adjustments?"
+    },
+    "intent": "acknowledge concern, explain the algorithm update, offer help with optimization",
+    "reply": {
+      "subject": "Re: New algorithm is causing issues",
+      "body": "Hi Mark,\n\nThank you for reaching out to us about the issues you're experiencing with the new algorithm. We apologize for any inconvenience this has caused and are happy to help you optimize your content for the new update.\n\nThe new algorithm is designed to prioritize high-quality, engaging content. We recommend reviewing our guidelines and adjusting your content strategy accordingly. If you have any further questions or concerns, please don't hesitate to reach out.\n\nBest,\nDev Team"
+    },
+    "metadata": {
+      "tone": "helpful_explanatory",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_016",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "sarahlee@outlook.com",
+      "to": "customer_service@e-commerce.com",
+      "subject": "Unhappy with the new website design",
+      "body": "I've been shopping on your website for years, but the new design is really frustrating. It's hard to find what I'm looking for, and the checkout process is slow. Can you please go back to the old design or at least make some improvements?"
+    },
+    "intent": "acknowledge frustration, explain the reasoning behind the design change, offer assistance",
+    "reply": {
+      "subject": "Re: Unhappy with the new website design",
+      "body": "Hi Sarah,\n\nThank you for taking the time to share your thoughts on our new website design. We apologize for any frustration this has caused and appreciate your feedback.\n\nWe redesigned the website to improve the overall user experience and make it more mobile-friendly. However, we understand that change can be difficult, and we're happy to help you get accustomed to the new design. We've included a link to a tutorial that will walk you through the new features and improvements: [link].\n\nIf you have any further questions or concerns, please don't hesitate to reach out.\n\nBest,\nCustomer Service"
+    },
+    "metadata": {
+      "tone": "understanding_helper",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_017",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "davidkim@google.com",
+      "to": "productteam@techcompany.com",
+      "subject": "Feedback on the new update",
+      "body": "I recently updated to the latest version of your software, and I'm experiencing some issues. The new features are great, but they're not working as expected. Can you please look into this and provide a fix?"
+    },
+    "intent": "acknowledge feedback, explain the update, offer support",
+    "reply": {
+      "subject": "Re: Feedback on the new update",
+      "body": "Hi David,\n\nThank you for taking the time to share your feedback on the new update. We apologize for any issues you're experiencing and appreciate your patience.\n\nWe're happy to help you troubleshoot the problems you're encountering. Please try the following steps: [steps]. If the issue persists, please don't hesitate to reach out, and we'll be happy to provide further assistance.\n\nBest,\nProduct Team"
+    },
+    "metadata": {
+      "tone": "helpful_supportive",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "ch_018",
+    "category": "complaint",
+    "incoming_email": {
+      "from": "emilychen@ymail.com",
+      "to": "feedback@travelwebsite.com",
+      "subject": "Disappointed with the new booking system",
+      "body": "I've been using your website to book flights for years, but the new booking system is really confusing. It's hard to compare prices and find the best deals. Can you please simplify the process or provide a tutorial on how to use the new system?"
+    },
+    "intent": "acknowledge disappointment, explain the new booking system, offer guidance",
+    "reply": {
+      "subject": "Re: Disappointed with the new booking system",
+      "body": "Hi Emily,\n\nThank you for sharing your thoughts on the new booking system. We apologize for any confusion this has caused and appreciate your feedback.\n\nWe've redesigned the booking system to make it more user-friendly and provide more options for our customers. However, we understand that change can be difficult, and we're happy to help you get accustomed to the new system. We've included a link to a tutorial that will walk you through the new features and improvements: [link].\n\nIf you have any further questions or concerns, please don't hesitate to reach out.\n\nBest,\nFeedback Team"
+    },
+    "metadata": {
+      "tone": "understanding_guiding",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_001",
+    "category": "sales",
+    "incoming_email": {
+      "from": "prospect@bigcorp.com",
+      "to": "sales@ourproduct.com",
+      "subject": "Pricing for 200 seats",
+      "body": "Hi,\n\nWe're interested in your product for our team of 200. Could you send over pricing for the Business and Enterprise plans?\n\nAlso, do you offer annual billing discounts?\n\nThanks,\nKim"
+    },
+    "intent": "provide pricing details, highlight annual discount, suggest a call to discuss needs",
+    "reply": {
+      "subject": "Re: Pricing for 200 seats",
+      "body": "Hi Kim,\n\nGreat to hear from you! Here's our pricing for 200 seats:\n\n**Business Plan**: $15/user/month ($3,000/month | $36,000/year)\n**Enterprise Plan**: $28/user/month ($5,600/month | $67,200/year)\n\nEnterprise includes SSO, advanced analytics, priority support, and a dedicated account manager.\n\n**Annual billing discount**: Yes! You save 20% with annual billing:\n- Business: $12/user/month ($28,800/year)\n- Enterprise: $22.40/user/month ($53,760/year)\n\nFor a team of 200, I'd recommend a quick call to understand your needs \u2014 we may be able to offer additional volume pricing. Would 20 minutes this week work?\n\nBest,\nSales Team"
+    },
+    "metadata": {
+      "tone": "enthusiastic_professional",
+      "urgency": "medium",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "sl_002",
+    "category": "sales",
+    "incoming_email": {
+      "from": "alex@smallbiz.io",
+      "to": "sales@ourproduct.com",
+      "subject": "Pricing Inquiry for 50 Users",
+      "body": "Hi,\n\nWe're looking into your product for our small business. Can you provide pricing for the Starter and Premium plans for 50 users?\n\nDo you have any discounts for quarterly payments?\n\nThanks,\nAlex"
+    },
+    "intent": "provide pricing details, highlight quarterly discount, suggest a call to discuss needs",
+    "reply": {
+      "subject": "Re: Pricing Inquiry for 50 Users",
+      "body": "Hi Alex,\n\nThanks for considering our product! Here's our pricing for 50 users:\n\n**Starter Plan**: $10/user/month ($500/month | $6,000/year)\n**Premium Plan**: $20/user/month ($1,000/month | $12,000/year)\n\nPremium includes enhanced security, advanced reporting, and priority support.\n\n**Quarterly billing discount**: Yes! You save 10% with quarterly billing:\n- Starter: $450/month ($5,400/year)\n- Premium: $900/month ($10,800/year)\n\nI'd love to discuss your needs in more detail. Would a 15-minute call work for you this week?\n\nBest,\nSales Team"
+    },
+    "metadata": {
+      "tone": "friendly_professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_003",
+    "category": "sales",
+    "incoming_email": {
+      "from": "samantha@midsizecorp.net",
+      "to": "sales@ourproduct.com",
+      "subject": "Quote for 100 Seats",
+      "body": "Hi,\n\nWe need a quote for your product for 100 users. Please include pricing for the Business and Enterprise plans, as well as any available discounts for annual billing.\n\nThanks,\nSamantha"
+    },
+    "intent": "provide pricing details, highlight annual discount, suggest a call to discuss customization",
+    "reply": {
+      "subject": "Re: Quote for 100 Seats",
+      "body": "Hi Samantha,\n\nHere's our pricing for 100 users:\n\n**Business Plan**: $18/user/month ($1,800/month | $21,600/year)\n**Enterprise Plan**: $32/user/month ($3,200/month | $38,400/year)\n\nEnterprise includes SSO, advanced analytics, priority support, and a dedicated account manager.\n\n**Annual billing discount**: Yes! You save 25% with annual billing:\n- Business: $13.50/user/month ($16,200/year)\n- Enterprise: $24/user/month ($28,800/year)\n\nFor a team of 100, we may be able to offer customized solutions. I'd recommend a 30-minute call to discuss your specific needs.\n\nBest,\nSales Team"
+    },
+    "metadata": {
+      "tone": "enthusiastic_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_004",
+    "category": "sales",
+    "incoming_email": {
+      "from": "david@largeenterprisecorp.com",
+      "to": "sales@ourproduct.com",
+      "subject": "Custom Pricing for 500 Users",
+      "body": "Hi,\n\nWe're interested in your product for our large enterprise. Can you provide custom pricing for 500 users? We're looking for a tailored solution with advanced features and priority support.\n\nThanks,\nDavid"
+    },
+    "intent": "provide custom pricing details, highlight priority support, suggest a call to discuss implementation",
+    "reply": {
+      "subject": "Re: Custom Pricing for 500 Users",
+      "body": "Hi David,\n\nWe'd be happy to provide custom pricing for your large enterprise. For 500 users, we can offer a tailored solution with advanced features and priority support.\n\nOur custom pricing starts at $40/user/month ($20,000/month | $240,000/year). However, we can discuss further discounts based on your specific needs.\n\nI'd recommend a 45-minute call to discuss implementation details and answer any questions you may have.\n\nBest,\nSales Team"
+    },
+    "metadata": {
+      "tone": "professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_005",
+    "category": "sales",
+    "incoming_email": {
+      "from": "emily@startup.io",
+      "to": "sales@ourproduct.com",
+      "subject": "Pricing for Startup",
+      "body": "Hi,\n\nWe're a startup looking for a product to help us grow. Can you provide pricing for your product for 20 users? Do you have any discounts for startups?\n\nThanks,\nEmily"
+    },
+    "intent": "provide pricing details, highlight startup discount, suggest a call to discuss growth",
+    "reply": {
+      "subject": "Re: Pricing for Startup",
+      "body": "Hi Emily,\n\nCongratulations on your startup! We're excited to help you grow. For 20 users, our pricing is:\n\n**Starter Plan**: $8/user/month ($160/month | $1,920/year)\n**Premium Plan**: $15/user/month ($300/month | $3,600/year)\n\nAs a startup, you qualify for our startup discount: 15% off our standard pricing for the first year.\n\nI'd love to discuss how our product can help you grow. Would a 20-minute call work for you this week?\n\nBest,\nSales Team"
+    },
+    "metadata": {
+      "tone": "supportive_professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_006",
+    "category": "sales",
+    "incoming_email": {
+      "from": "jack@agency.co",
+      "to": "sales@ourproduct.com",
+      "subject": "Pricing for Agency",
+      "body": "Hi,\n\nWe're an agency looking for a product to offer our clients. Can you provide pricing for your product for 50 users? Do you have any discounts for agencies?\n\nThanks,\nJack"
+    },
+    "intent": "provide pricing details, highlight agency discount, suggest a call to discuss partnership",
+    "reply": {
+      "subject": "Re: Pricing for Agency",
+      "body": "Hi Jack,\n\nWe're happy to work with agencies! For 50 users, our pricing is:\n\n**Business Plan**: $12/user/month ($600/month | $7,200/year)\n**Enterprise Plan**: $25/user/month ($1,250/month | $15,000/year)\n\nAs an agency, you qualify for our agency discount: 20% off our standard pricing for the first year.\n\nI'd recommend a 30-minute call to discuss how we can partner to offer our product to your clients.\n\nBest,\nSales Team"
+    },
+    "metadata": {
+      "tone": "collaborative_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_007",
+    "category": "sales",
+    "incoming_email": {
+      "from": "cio@hospital.org",
+      "to": "enterprise@healthtech.com",
+      "subject": "Security and compliance questions",
+      "body": "Hello,\n\nBefore we proceed with the pilot, our security team needs answers to these:\n\n1. Are you HIPAA compliant?\n2. Where is data stored?\n3. Do you support on-premise deployment?\n4. What's your data retention policy?\n\nPlease provide documentation if available.\n\nDr. Patel\nCIO, Regional Hospital"
+    },
+    "intent": "answer all security questions directly, provide documentation links, offer a security review call",
+    "reply": {
+      "subject": "Re: Security and compliance questions",
+      "body": "Hi Dr. Patel,\n\nExcellent questions \u2014 happy to address each one:\n\n1. **HIPAA Compliance**: Yes, fully compliant. We sign BAAs with all healthcare clients. Our latest audit report is attached.\n\n2. **Data Storage**: All data is stored in SOC 2 Type II certified AWS data centers in the US (us-east-1 and us-west-2). We can restrict to a specific region if required.\n\n3. **On-Premise**: We offer a hybrid deployment option \u2014 the core application runs in our cloud, but sensitive data can remain on your infrastructure. Full on-premise is available for Enterprise Plus clients.\n\n4. **Data Retention**: Configurable per organization. Default is 7 years for healthcare clients, with automated purging. You control retention policies through the admin panel.\n\nI've attached our security whitepaper and SOC 2 report. I'd also recommend a 30-minute call with our security engineer to address any follow-up questions from your team.\n\nWould sometime next week work?\n\nBest regards,\nEnterprise Team"
+    },
+    "metadata": {
+      "tone": "thorough_professional",
+      "urgency": "high",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "sl_008",
+    "category": "sales",
+    "incoming_email": {
+      "from": "itdirector@university.edu",
+      "to": "sales@edtech.io",
+      "subject": "Compliance and Infrastructure Questions",
+      "body": "Hello,\n\nWe're evaluating your platform for our upcoming project. Could you please provide information on:\n\n1. FERPA compliance?\n2. Data center locations?\n3. Support for single sign-on?\n4. Your backup and disaster recovery process?\n\nPlease share any relevant documentation.\n\nBest,\nJohn Lee\nIT Director, University of Michigan"
+    },
+    "intent": "answer all infrastructure questions directly, provide documentation links, offer a technical review call",
+    "reply": {
+      "subject": "Re: Compliance and Infrastructure Questions",
+      "body": "Hi John,\n\nWe're happy to address your questions:\n\n1. **FERPA Compliance**: Yes, we're fully compliant. Our latest audit report is attached.\n\n2. **Data Centers**: We use SOC 2 Type II certified Azure data centers in the US (us-central and us-west).\n\n3. **Single Sign-On**: We support SSO through SAML 2.0 and OIDC.\n\n4. **Backup and Recovery**: We have a daily backup process with a 30-day retention period. Our disaster recovery plan ensures 99.99% uptime.\n\nI've attached our security whitepaper and Azure compliance report. Let's schedule a 30-minute call with our technical engineer to discuss further.\n\nBest regards,\nEdTech Sales Team"
+    },
+    "metadata": {
+      "tone": "thorough_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_009",
+    "category": "sales",
+    "incoming_email": {
+      "from": "cfo@financecompany.com",
+      "to": "support@fintech.co",
+      "subject": "Security and Compliance Inquiry",
+      "body": "Hello,\n\nWe're interested in your services, but need to ensure compliance with financial regulations. Could you please provide:\n\n1. SOC 2 report?\n2. Information on data encryption?\n3. Details on access controls?\n\nThank you,\nMichael Davis\nCFO, Finance Company"
+    },
+    "intent": "answer all security questions directly, provide documentation links, offer a security review call",
+    "reply": {
+      "subject": "Re: Security and Compliance Inquiry",
+      "body": "Hi Michael,\n\nWe're glad to provide the information you need:\n\n1. **SOC 2 Report**: Our latest report is attached.\n\n2. **Data Encryption**: We use AES-256 encryption for all data in transit and at rest.\n\n3. **Access Controls**: We have role-based access controls and multifactor authentication.\n\nI've also attached our security whitepaper. We'd be happy to schedule a call with our security engineer to discuss further.\n\nBest regards,\nFintech Support Team"
+    },
+    "metadata": {
+      "tone": "professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_010",
+    "category": "sales",
+    "incoming_email": {
+      "from": "cto@startup.io",
+      "to": "partnerships@techplatform.com",
+      "subject": "Technical Due Diligence",
+      "body": "Hello,\n\nWe're exploring a potential partnership and need to conduct technical due diligence. Could you please provide information on:\n\n1. Your technology stack?\n2. Data processing and storage?\n3. Security measures in place?\n\nBest,\nEmily Chen\nCTO, Startup"
+    },
+    "intent": "answer all technical questions directly, provide documentation links, offer a technical review call",
+    "reply": {
+      "subject": "Re: Technical Due Diligence",
+      "body": "Hi Emily,\n\nWe're excited about the potential partnership. Here are the details you requested:\n\n1. **Technology Stack**: We use a microservices architecture with Docker and Kubernetes.\n\n2. **Data Processing and Storage**: We use a combination of relational and NoSQL databases, with data stored in SOC 2 certified data centers.\n\n3. **Security Measures**: We have a robust security framework with encryption, access controls, and regular security audits.\n\nI've attached our technical whitepaper and SOC 2 report. Let's schedule a call with our technical team to discuss further.\n\nBest regards,\nTech Platform Team"
+    },
+    "metadata": {
+      "tone": "thorough_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_011",
+    "category": "sales",
+    "incoming_email": {
+      "from": "coo@healthcareprovider.net",
+      "to": "customer-success@healthtech.io",
+      "subject": "Compliance and Security Questions",
+      "body": "Hello,\n\nWe're implementing your platform and need to ensure compliance with healthcare regulations. Could you please provide:\n\n1. HIPAA compliance documentation?\n2. Information on data storage and processing?\n3. Details on security measures in place?\n\nThank you,\nSarah Taylor\nCOO, Healthcare Provider"
+    },
+    "intent": "answer all security questions directly, provide documentation links, offer a security review call",
+    "reply": {
+      "subject": "Re: Compliance and Security Questions",
+      "body": "Hi Sarah,\n\nWe're happy to provide the information you need:\n\n1. **HIPAA Compliance**: We're fully compliant and sign BAAs with all healthcare clients. Our latest audit report is attached.\n\n2. **Data Storage and Processing**: We store data in SOC 2 Type II certified AWS data centers in the US.\n\n3. **Security Measures**: We have a robust security framework with encryption, access controls, and regular security audits.\n\nI've also attached our security whitepaper. We'd be happy to schedule a call with our security engineer to discuss further.\n\nBest regards,\nHealthTech Customer Success Team"
+    },
+    "metadata": {
+      "tone": "professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "sl_012",
+    "category": "sales",
+    "incoming_email": {
+      "from": "director@nonprofit.org",
+      "to": "support@nonprofitech.com",
+      "subject": "Security and Compliance Inquiry",
+      "body": "Hello,\n\nWe're considering your platform for our nonprofit organization. Could you please provide information on:\n\n1. GDPR compliance?\n2. Data protection policies?\n3. Security measures in place?\n\nThank you,\nDavid Lee\nDirector, Nonprofit Organization"
+    },
+    "intent": "answer all security questions directly, provide documentation links, offer a security review call",
+    "reply": {
+      "subject": "Re: Security and Compliance Inquiry",
+      "body": "Hi David,\n\nWe're glad to provide the information you need:\n\n1. **GDPR Compliance**: We're fully compliant with GDPR regulations. Our latest audit report is attached.\n\n2. **Data Protection Policies**: We have a robust data protection policy in place, which is attached.\n\n3. **Security Measures**: We have a robust security framework with encryption, access controls, and regular security audits.\n\nI've also attached our security whitepaper. We'd be happy to schedule a call with our security engineer to discuss further.\n\nBest regards,\nNonprofit Tech Support Team"
+    },
+    "metadata": {
+      "tone": "thorough_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_001",
+    "category": "internal",
+    "incoming_email": {
+      "from": "hr@company.com",
+      "to": "all-staff@company.com",
+      "subject": "Reminder: Performance reviews due Friday",
+      "body": "Hi everyone,\n\nFriendly reminder that self-assessments for the mid-year performance review are due this Friday at 5pm. Please complete them in the HR portal.\n\nIf you have questions about the process, check the FAQ or reach out to your HR partner.\n\nThanks,\nHR Team"
+    },
+    "intent": "acknowledge, confirm completion timeline, ask a specific question about the process",
+    "reply": {
+      "subject": "Re: Reminder: Performance reviews due Friday",
+      "body": "Hi HR Team,\n\nThanks for the reminder. I'll have my self-assessment submitted by Thursday.\n\nOne quick question: for the \"key accomplishments\" section, should we focus only on this half or include carryover projects from Q4 of last year?\n\nThanks,\nAlex"
+    },
+    "metadata": {
+      "tone": "casual_professional",
+      "urgency": "medium",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "it_002",
+    "category": "internal",
+    "incoming_email": {
+      "from": "management@xyzcorp.net",
+      "to": "teamleads@xyzcorp.net",
+      "subject": "Reminder: Quarterly goal settings due Monday",
+      "body": "Hello team leads,\n\nThis is a reminder that quarterly goal settings for your teams are due next Monday. Please ensure all team members have their objectives set in the system by then.\n\nFor any questions, refer to the goal setting guide or contact your supervisor.\n\nBest,\nManagement"
+    },
+    "intent": "acknowledge, confirm team's readiness, inquire about a specific goal setting criterion",
+    "reply": {
+      "subject": "Re: Reminder: Quarterly goal settings due Monday",
+      "body": "Hello Management,\n\nThank you for the reminder. Our team is on track to meet the deadline.\n\nCould you clarify if the 'innovation' criterion applies to all departments or just those in R&D?\n\nRegards,\nEthan"
+    },
+    "metadata": {
+      "tone": "professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_003",
+    "category": "internal",
+    "incoming_email": {
+      "from": "admin@techsupport.com",
+      "to": "all-engineers@techsupport.com",
+      "subject": "Important: Project reports due by end of week",
+      "body": "Hi engineers,\n\nDon't forget that project reports for the current cycle are due by the end of this week. Reports must be submitted through the project management tool.\n\nIf you encounter any issues, please consult the user manual or reach out to the admin team.\n\nThanks,\nAdmin Team"
+    },
+    "intent": "confirm submission, ask about report format",
+    "reply": {
+      "subject": "Re: Important: Project reports due by end of week",
+      "body": "Hi Admin Team,\n\nJust confirming I'll have my report in by Friday. Should we follow the standard template for this cycle or are there any updates to the format?\n\nThanks,\nLiam"
+    },
+    "metadata": {
+      "tone": "casual_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_004",
+    "category": "internal",
+    "incoming_email": {
+      "from": "compliance@financialservices.co",
+      "to": "all-staff@financialservices.co",
+      "subject": "Reminder: Mandatory training modules due by month's end",
+      "body": "Dear all,\n\nA reminder that all staff must complete the mandatory compliance training modules by the end of the month. These modules are available on the company's learning platform.\n\nFor technical issues, please contact IT support.\n\nBest regards,\nCompliance Department"
+    },
+    "intent": "acknowledge, confirm completion, inquire about module availability",
+    "reply": {
+      "subject": "Re: Reminder: Mandatory training modules due by month's end",
+      "body": "Dear Compliance Department,\n\nThank you for the reminder. I've already completed the necessary modules.\n\nHowever, I noticed that one of the modules was not available due to maintenance. Will it be accessible before the deadline?\n\nThanks,\nNoah"
+    },
+    "metadata": {
+      "tone": "formal",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_005",
+    "category": "internal",
+    "incoming_email": {
+      "from": "feedback@customerexperience.io",
+      "to": "support@customerexperience.io",
+      "subject": "Action Required: Customer feedback response due ASAP",
+      "body": "Hi support team,\n\nWe've received customer feedback that requires a response. Please log in to the feedback portal and address the open tickets as soon as possible.\n\nGuidelines for responses are available in the portal's resource section.\n\nThanks,\nFeedback Team"
+    },
+    "intent": "confirm action, ask about response guidelines",
+    "reply": {
+      "subject": "Re: Action Required: Customer feedback response due ASAP",
+      "body": "Hi Feedback Team,\n\nI'm on it and will respond to the feedback promptly. Just to clarify, are there any specific tone or content guidelines we should follow for these responses?\n\nBest,\nAva"
+    },
+    "metadata": {
+      "tone": "professional",
+      "urgency": "high",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_006",
+    "category": "internal",
+    "incoming_email": {
+      "from": "it@company.net",
+      "to": "all-employees@company.net",
+      "subject": "Reminder: Software updates this weekend",
+      "body": "Hello everyone,\n\nThis is a reminder that our IT department will be performing software updates this weekend. This may cause intermittent access to some systems.\n\nPlease save your work and log out of all applications by Friday evening to ensure a smooth update process.\n\nThanks,\nIT Department"
+    },
+    "intent": "acknowledge, confirm system availability",
+    "reply": {
+      "subject": "Re: Reminder: Software updates this weekend",
+      "body": "Hi IT Department,\n\nThanks for letting us know. Will all systems be back online by Monday morning, or should we expect any downtime?\n\nRegards,\nJulian"
+    },
+    "metadata": {
+      "tone": "casual_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_007",
+    "category": "internal",
+    "incoming_email": {
+      "from": "teamlead@company.com",
+      "to": "backend-team@company.com",
+      "subject": "New coding standards \u2014 please review",
+      "body": "Hi team,\n\nI've drafted new coding standards for our Python services. Please review the doc and leave comments by next Wednesday:\n\nhttps://docs.internal/coding-standards-v2\n\nKey changes:\n- Strict type hints everywhere\n- Mandatory docstrings for public functions\n- New error handling patterns\n\nLet's discuss any concerns in Thursday's meeting.\n\nCheers,\nRaj"
+    },
+    "intent": "acknowledge, express support, raise one specific concern constructively",
+    "reply": {
+      "subject": "Re: New coding standards \u2014 please review",
+      "body": "Hey Raj,\n\nThanks for putting this together \u2014 the doc looks solid overall. I'm especially glad to see the strict type hints requirement; that's been a pain point in code reviews.\n\nOne thing I'd flag: the new error handling pattern (custom exception hierarchy) might need a migration guide. We have ~30 services using the old pattern, and without a clear transition plan, we'll end up with inconsistency. Happy to help draft a migration guide if useful.\n\nI'll leave detailed comments in the doc by Tuesday.\n\nCheers,\nAlex"
+    },
+    "metadata": {
+      "tone": "collaborative_constructive",
+      "urgency": "low",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "it_008",
+    "category": "internal",
+    "incoming_email": {
+      "from": "projectmanager@techcorp.io",
+      "to": "dev-team@techcorp.io",
+      "subject": "Updated project timeline \u2014 review and feedback",
+      "body": "Hello team,\n\nI've updated the project timeline to reflect the new deadlines. Please review the updated document and provide your feedback by Friday:\n\nhttps://docs.techcorp/timeline-v3\n\nKey updates:\n- New milestone for the UI overhaul\n- Adjusted deadlines for the backend services\n- Added a buffer for testing and QA\n\nLet's discuss any concerns in our next meeting.\n\nBest,\nEva"
+    },
+    "intent": "acknowledge, express support, raise one specific concern constructively",
+    "reply": {
+      "subject": "Re: Updated project timeline \u2014 review and feedback",
+      "body": "Hi Eva,\n\nThanks for the update. The new timeline looks more realistic, especially with the added buffer for testing.\n\nOne potential issue: the UI overhaul milestone might conflict with our planned database migration. We should ensure these two tasks are properly coordinated to avoid delays. I can help with creating a coordination plan if needed.\n\nI'll review the document in more detail and provide comments by Thursday.\n\nThanks,\nLiam"
+    },
+    "metadata": {
+      "tone": "collaborative_constructive",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_009",
+    "category": "internal",
+    "incoming_email": {
+      "from": "teamlead@softwarehouse.net",
+      "to": "frontend-team@softwarehouse.net",
+      "subject": "New design guidelines \u2014 please review",
+      "body": "Hi team,\n\nI've put together new design guidelines for our web applications. Please take a look and leave your comments by next Monday:\n\nhttps://docs.softwarehouse/design-guidelines-v2\n\nKey updates:\n- New color palette\n- Updated typography guidelines\n- Improved accessibility standards\n\nLet's discuss any feedback in our next meeting.\n\nCheers,\nJulia"
+    },
+    "intent": "acknowledge, express support, raise one specific concern constructively",
+    "reply": {
+      "subject": "Re: New design guidelines \u2014 please review",
+      "body": "Hey Julia,\n\nThe new design guidelines look great, especially the improved accessibility standards. One thing to consider: the new color palette might not be suitable for our existing branding. We should ensure the new palette aligns with our brand identity to maintain consistency across all platforms.\n\nI'll review the document in more detail and provide comments by Friday.\n\nThanks,\nNoah"
+    },
+    "metadata": {
+      "tone": "collaborative_constructive",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_010",
+    "category": "internal",
+    "incoming_email": {
+      "from": "seniormanager@itfirm.co",
+      "to": "infrastructure-team@itfirm.co",
+      "subject": "Server migration plan \u2014 review and feedback",
+      "body": "Hello team,\n\nI've created a plan for migrating our servers to the new data center. Please review the document and provide your feedback by next Wednesday:\n\nhttps://docs.itfirm/migration-plan-v1\n\nKey points:\n- Migration timeline\n- Server configuration updates\n- Backup and disaster recovery procedures\n\nLet's discuss any concerns in our next meeting.\n\nBest,\nRyan"
+    },
+    "intent": "acknowledge, express support, raise one specific concern constructively",
+    "reply": {
+      "subject": "Re: Server migration plan \u2014 review and feedback",
+      "body": "Hi Ryan,\n\nThanks for putting this together. The migration plan looks solid, but I do have one concern: the backup and disaster recovery procedures might not be sufficient for our critical systems. We should consider adding more redundancy to ensure business continuity in case of an outage.\n\nI'll leave detailed comments in the document by Tuesday.\n\nThanks,\nEthan"
+    },
+    "metadata": {
+      "tone": "collaborative_constructive",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_011",
+    "category": "internal",
+    "incoming_email": {
+      "from": "productowner@startup.io",
+      "to": "development-team@startup.io",
+      "subject": "New feature requirements \u2014 review and feedback",
+      "body": "Hi team,\n\nI've outlined the requirements for the new feature. Please review the document and provide your feedback by Friday:\n\nhttps://docs.startup/feature-requirements-v1\n\nKey points:\n- Feature description\n- User stories\n- Acceptance criteria\n\nLet's discuss any concerns in our next meeting.\n\nCheers,\nSophia"
+    },
+    "intent": "acknowledge, express support, raise one specific concern constructively",
+    "reply": {
+      "subject": "Re: New feature requirements \u2014 review and feedback",
+      "body": "Hey Sophia,\n\nThe new feature requirements look good, but I think we should consider the potential impact on our existing API. The new feature might require significant changes to our API endpoints, which could affect our integrations with other services. We should ensure a smooth transition for our partners.\n\nI'll review the document in more detail and provide comments by Thursday.\n\nThanks,\nJackson"
+    },
+    "metadata": {
+      "tone": "collaborative_constructive",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "it_012",
+    "category": "internal",
+    "incoming_email": {
+      "from": "technicallead@devstudio.com",
+      "to": "quality-assurance-team@devstudio.com",
+      "subject": "Test automation framework \u2014 review and feedback",
+      "body": "Hello team,\n\nI've created a test automation framework for our applications. Please review the document and provide your feedback by next Monday:\n\nhttps://docs.devstudio/test-automation-v1\n\nKey points:\n- Framework architecture\n- Test case examples\n- Integration with CI/CD pipeline\n\nLet's discuss any concerns in our next meeting.\n\nBest,\nAva"
+    },
+    "intent": "acknowledge, express support, raise one specific concern constructively",
+    "reply": {
+      "subject": "Re: Test automation framework \u2014 review and feedback",
+      "body": "Hi Ava,\n\nThe test automation framework looks promising, especially the integration with our CI/CD pipeline. One thing to consider: the framework might not support all the browsers and devices we need to test. We should ensure the framework is flexible enough to accommodate our testing requirements.\n\nI'll review the document in more detail and provide comments by Friday.\n\nThanks,\nMason"
+    },
+    "metadata": {
+      "tone": "collaborative_constructive",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_001",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "vendor@supplies.com",
+      "to": "procurement@ourcompany.com",
+      "subject": "Following up on proposal sent last week",
+      "body": "Hi,\n\nJust checking in on the proposal I sent last Tuesday for the office supplies contract. Have you had a chance to review it?\n\nHappy to answer any questions or adjust the terms.\n\nBest,\nTom"
+    },
+    "intent": "confirm receipt, explain the delay, give a timeline for decision",
+    "reply": {
+      "subject": "Re: Following up on proposal sent last week",
+      "body": "Hi Tom,\n\nThanks for following up. Yes, we received your proposal and it's currently under review. The delay is because we're comparing quotes from three vendors \u2014 we want to make sure we do our due diligence.\n\nWe expect to make a decision by end of next week. I'll reach out as soon as we have an update.\n\nIf the timeline doesn't work for your team, please let me know and we can discuss.\n\nBest,\nProcurement Team"
+    },
+    "metadata": {
+      "tone": "professional_transparent",
+      "urgency": "low",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "fu_002",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "sales@furniturestore.com",
+      "to": "purchasing@ourfirm.com",
+      "subject": "Checking on status of quote for new desks",
+      "body": "Hi,\n\nWanted to check if you've had time to consider our quote for the new office furniture. We believe our desks would be a great fit.\n\nLooking forward to hearing back from you.\n\nBest,\nSamantha"
+    },
+    "intent": "confirm receipt, explain the delay, give a timeline for decision",
+    "reply": {
+      "subject": "Re: Checking on status of quote for new desks",
+      "body": "Hi Samantha,\n\nThank you for your email. We have received your quote and are reviewing it along with a few other options. We expect to make a decision within the next 10 days.\n\nIf you have any questions or need to discuss further, please don't hesitate to reach out.\n\nBest,\nPurchasing Department"
+    },
+    "metadata": {
+      "tone": "professional_polite",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_003",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "accountmanager@softwarecompany.com",
+      "to": "it@ourorganization.com",
+      "subject": "Following up on demo for project management tool",
+      "body": "Hi IT Team,\n\nFollowing up on the demo we did last Thursday for our project management software. Have you had a chance to discuss it internally?\n\nWe're excited about the potential for our tool to help your team.\n\nBest,\nMichael"
+    },
+    "intent": "confirm receipt, explain the delay, give a timeline for decision",
+    "reply": {
+      "subject": "Re: Following up on demo for project management tool",
+      "body": "Hi Michael,\n\nYes, we did receive the demo and appreciate the time you took to show us the capabilities of your software. We are currently evaluating a few different options and will be in touch soon.\n\nThanks again for your patience.\n\nBest,\nIT Department"
+    },
+    "metadata": {
+      "tone": "professional_courteous",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_004",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "vendor@travelagency.com",
+      "to": "events@ourcompany.com",
+      "subject": "Checking on decision for conference travel arrangements",
+      "body": "Hi Events Team,\n\nJust checking in on the status of our proposal for handling your conference travel arrangements. We believe our services would greatly benefit your attendees.\n\nPlease let me know if there's any additional information we can provide.\n\nBest,\nEmily"
+    },
+    "intent": "confirm receipt, explain the delay, give a timeline for decision",
+    "reply": {
+      "subject": "Re: Checking on decision for conference travel arrangements",
+      "body": "Hi Emily,\n\nThank you for your email. We are still in the process of reviewing proposals from several travel agencies. We anticipate making a final decision by the end of the month.\n\nI will be in touch with you shortly to discuss further.\n\nBest,\nEvents Coordinator"
+    },
+    "metadata": {
+      "tone": "professional_transparent",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_005",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "consultant@marketingfirm.com",
+      "to": "marketing@ourbusiness.com",
+      "subject": "Following up on marketing strategy proposal",
+      "body": "Hi Marketing Team,\n\nI hope this email finds you well. I wanted to follow up on the marketing strategy proposal we submitted last week. We're excited about the potential to help grow your brand.\n\nLooking forward to the opportunity to discuss it further.\n\nBest,\nDavid"
+    },
+    "intent": "confirm receipt, explain the delay, give a timeline for decision",
+    "reply": {
+      "subject": "Re: Following up on marketing strategy proposal",
+      "body": "Hi David,\n\nThanks for reaching out. We have received your proposal and are currently reviewing it. Due to the complexity of the project, our review process is taking a bit longer than expected.\n\nWe expect to have an update for you by early next month.\n\nBest,\nMarketing Department"
+    },
+    "metadata": {
+      "tone": "professional_polite",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_006",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "representative@logisticscompany.com",
+      "to": "operations@ourcorporation.com",
+      "subject": "Status update on transportation services proposal",
+      "body": "Hi Operations Team,\n\nI hope you're doing well. I'm following up on the proposal we sent over for our transportation services. We believe our services can significantly improve your supply chain efficiency.\n\nPlease let me know if you need any additional information from us.\n\nBest,\nChristopher"
+    },
+    "intent": "confirm receipt, explain the delay, give a timeline for decision",
+    "reply": {
+      "subject": "Re: Status update on transportation services proposal",
+      "body": "Hi Christopher,\n\nThank you for your follow-up. We have your proposal under review and are comparing it with other logistics providers. The decision-making process is taking a bit longer due to the holiday season.\n\nWe anticipate making a decision by mid-January and will be in touch soon.\n\nBest,\nOperations Team"
+    },
+    "metadata": {
+      "tone": "professional_courteous",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_007",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "candidate@email.com",
+      "to": "recruiting@company.com",
+      "subject": "Following up on interview \u2014 Senior Engineer role",
+      "body": "Hi,\n\nI interviewed for the Senior Engineer position two weeks ago and haven't heard back. I'm still very interested in the role and was wondering if there's an update on the hiring timeline.\n\nThank you for your time.\n\nBest,\nEmily"
+    },
+    "intent": "apologize for the delay, provide honest timeline update, keep the candidate warm",
+    "reply": {
+      "subject": "Re: Following up on interview \u2014 Senior Engineer role",
+      "body": "Hi Emily,\n\nThank you for your patience and for following up \u2014 I apologize for the delay in getting back to you.\n\nYour interview went really well, and you're still actively being considered. We're finishing up final-round interviews this week and expect to make a decision by next Friday.\n\nI'll personally make sure you hear from us by then, regardless of the outcome.\n\nThank you again for your interest in the role \u2014 we really enjoyed meeting you.\n\nBest,\nRecruiting Team"
+    },
+    "metadata": {
+      "tone": "warm_professional",
+      "urgency": "medium",
+      "source": "hand_authored"
+    }
+  },
+  {
+    "id": "fu_008",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "samantha.jones@email.com",
+      "to": "hr@techcorp.com",
+      "subject": "Following up on interview for Data Analyst role",
+      "body": "Hi,\n\nI had an interview for the Data Analyst position on January 10th and wanted to express my continued interest in the role. Could you please provide an update on the hiring process?"
+    },
+    "intent": "apologize for the delay, provide honest timeline update, keep the candidate warm",
+    "reply": {
+      "subject": "Re: Following up on interview for Data Analyst role",
+      "body": "Hi Samantha,\n\nThank you for reaching out and for your patience. We're still reviewing candidates and expect to complete the process by the end of the month. You'll hear from us soon.\n\nBest,\nHR Team"
+    },
+    "metadata": {
+      "tone": "professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_009",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "david.lee@email.com",
+      "to": "careers@financesolutions.com",
+      "subject": "Checking in on status of Financial Advisor application",
+      "body": "Hi,\n\nIt's been three weeks since my interview for the Financial Advisor role. I'm still very interested and was wondering if there were any updates on the decision timeline.\n\nThank you for your time.\n\nBest,\nDavid"
+    },
+    "intent": "apologize for the delay, provide honest timeline update, keep the candidate warm",
+    "reply": {
+      "subject": "Re: Checking in on status of Financial Advisor application",
+      "body": "Hi David,\n\nThank you for following up. We appreciate your enthusiasm for the role. We're nearing the final stages of our interview process and anticipate making a decision within the next two weeks. We'll be in touch regardless of the outcome.\n\nBest,\nCareers Team"
+    },
+    "metadata": {
+      "tone": "warm_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_010",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "olivia.martin@email.com",
+      "to": "recruitment@healthservices.com",
+      "subject": "Following up on interview for Healthcare Coordinator position",
+      "body": "Hi,\n\nI interviewed for the Healthcare Coordinator role on February 2nd and haven't received an update. I'm eager to contribute to your team and would appreciate any information on the current status of my application."
+    },
+    "intent": "apologize for the delay, provide honest timeline update, keep the candidate warm",
+    "reply": {
+      "subject": "Re: Following up on interview for Healthcare Coordinator position",
+      "body": "Hi Olivia,\n\nThank you for your email and for your interest in the Healthcare Coordinator role. We're currently finalizing our selection process, which includes internal discussions and reference checks. We expect to finalize our decision by mid-March and will be in touch with all candidates by then.\n\nThank you for your patience and understanding.\n\nBest,\nRecruitment Team"
+    },
+    "metadata": {
+      "tone": "professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_011",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "benjamin.hall@email.com",
+      "to": "talentacquisition@softwaredev.com",
+      "subject": "Checking on status of Software Engineer application",
+      "body": "Hi,\n\nI'm following up on my application for the Software Engineer position, which I interviewed for on January 25th. I'm excited about the opportunity to join your team and contribute to the company's success.\n\nCould you please let me know if there's an update on the hiring timeline?"
+    },
+    "intent": "apologize for the delay, provide honest timeline update, keep the candidate warm",
+    "reply": {
+      "subject": "Re: Checking on status of Software Engineer application",
+      "body": "Hi Benjamin,\n\nThank you for reaching out and for your continued interest in the Software Engineer role. We're nearing the completion of our interview cycle and expect to extend offers to selected candidates by the end of the month. Your application is still under consideration, and we appreciate your patience during this process.\n\nBest,\nTalent Acquisition Team"
+    },
+    "metadata": {
+      "tone": "warm_professional",
+      "urgency": "medium",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "fu_012",
+    "category": "follow_up",
+    "incoming_email": {
+      "from": "charlotte.brown@email.com",
+      "to": "recruitmentteam@marketingfirm.com",
+      "subject": "Following up on Marketing Manager interview",
+      "body": "Hi,\n\nI had an interview for the Marketing Manager position on January 18th and wanted to express my gratitude for the opportunity. I'm eager to learn about the next steps in the process and if there's any additional information I can provide to support my application."
+    },
+    "intent": "apologize for the delay, provide honest timeline update, keep the candidate warm",
+    "reply": {
+      "subject": "Re: Following up on Marketing Manager interview",
+      "body": "Hi Charlotte,\n\nThank you for your email and for your interest in the Marketing Manager role. We're currently in the process of evaluating all candidates and expect to make a decision within the next three weeks. We'll be in touch with all applicants to inform them of the outcome.\n\nThank you again for your patience and for being part of our recruitment process.\n\nBest,\nRecruitment Team"
+    },
+    "metadata": {
+      "tone": "professional",
+      "urgency": "low",
+      "source": "llm_augmented"
+    }
+  },
+  {
+    "id": "cs_103",
+    "category": "customer_support",
+    "incoming_email": {
+      "from": "user-provided",
+      "to": "user-provided",
+      "subject": "Non availability of service even after payment",
+      "body": "Hi Support, I am extremely frustrated. My production application has been returning 500 errors for the last 12 hours because your API is down. To make matters worse, I just checked my billing statement and I was charged $499 for the Enterprise tier, but I downgraded to the Pro plan ($99) last Thursday! I need my API access restored immediately and a refund for the massive overcharge. If this isn't fixed today, I am migrating to your competitor."
+    },
+    "intent": "polite",
+    "reply": {
+      "subject": "Re: Non availability of service even after payment",
+      "body": "\u2502\n\u2502  I'm truly sorry for the issues you're experiencing with our API and the billing     \u2502\n\u2502  error. I understand how frustrating this must be, especially with the impact on     \u2502\n\u2502  your production application. I've alerted our team to investigate and resolve the   \u2502\n\u2502  API issue as soon as possible, and you should see your access restored shortly.     \u2502\n\u2502                                                                                      \u2502\n\u2502  Regarding the billing discrepancy, we'll look into this immediately. If there was   \u2502\n\u2502  an error in processing your plan downgrade, we'll correct it and ensure you're      \u2502\n\u2502  refunded the difference. Our team will review your account details and reach out    \u2502\n\u2502  to you if we need any additional information to complete the correction.            \u2502\n\u2502                                                                                      \u2502\n\u2502  Please allow us a few hours to address these issues. If there are any               \u2502\n\u2502  complications or we need further clarification from you, we'll be in touch. Your    \u2502\n\u2502  satisfaction and the functionality of our services are our top priorities, and I    \u2502\n\u2502  appreciate your patience as we work to resolve these matters.                       \u2502\n\u2502"
+    },
+    "metadata": {
+      "tone": "user_provided",
+      "urgency": "medium",
+      "source": "user_added"
+    }
+  }
+]
