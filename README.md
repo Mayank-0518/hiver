@@ -2,6 +2,32 @@
 
 An AI-powered email response system that generates suggested replies to incoming emails, grounded in a dataset of past email-reply pairs using RAG (Retrieval-Augmented Generation). It includes a comprehensive 6-metric evaluation system to measure the accuracy and quality of the generated replies.
 
+## Architecture & State Machine
+
+```mermaid
+flowchart TD
+    A["🖥️ Terminal App (main.py)"] --> B["📧 Email Input + Intent"]
+    B --> C["🔍 RAG Retriever"]
+    C --> D["📚 Dataset (JSON)"]
+    C --> E["🧠 Vector Store (FAISS)"]
+    E --> F["Top-K Similar Emails"]
+    F --> G["📝 Prompt Builder"]
+    B --> G
+    G --> H["🤖 LLM (Groq API)"]
+    H --> I["✉️ Generated Reply"]
+    I --> J["📊 Evaluator"]
+    J --> K["Metrics Report"]
+    K --> L{"User Decision"}
+    L -->|"Accept (Enter)"| M["✅ Done"]
+    L -->|"Retry (R) + Feedback"| G
+    
+    style A fill:#1a1a2e,color:#e0e0ff,stroke:#7c3aed
+    style H fill:#1a1a2e,color:#e0e0ff,stroke:#7c3aed
+    style J fill:#1a1a2e,color:#e0e0ff,stroke:#7c3aed
+    style D fill:#0d1117,color:#c9d1d9,stroke:#30363d
+    style E fill:#0d1117,color:#c9d1d9,stroke:#30363d
+```
+
 ---
 
 ## 1. The Dataset
@@ -97,7 +123,47 @@ The batch evaluator (`evaluation/run_eval.py`) outputs:
 
 ---
 
-## 5. How to Run It
+## 5. Terminal App UI Flow (Component 6)
+
+The terminal app is designed to be interactive and easy to use. Here is the flow when you paste an email:
+
+```
+┌─────────────────────────────────────────────────────────┐
+│   ✉️  AI Email Response Assistant                       │
+└─────────────────────────────────────────────────────────┘
+
+📧 Paste the incoming email:
+> Hi team, just wanted to check in on the Q3 roadmap.
+> Are we still on track for the August milestone?  
+
+🎯 What kind of reply do you want?
+> confirm we're on track, mention one risk about the auth module
+
+⏳ Finding similar past emails...
+⏳ Generating reply...
+
+┌─── Generated Reply ──────────────────────────────────────┐
+│  Hi Sarah,                                               │
+│  Thanks for checking in. We're on track for the          │
+│  August milestone...                                     │
+└──────────────────────────────────────────────────────────┘
+
+⏳ Evaluating response quality...
+
+┌─── Evaluation Report ────────────────────────────────────┐
+│  Overall Score: 88/100 (A)                               │
+│  ✅ Intent Fulfillment    : YES                          │
+│  📊 Relevance             : 5/5                          │
+│  🎭 Tone                  : 5/5                          │
+│  ...                                                     │
+└──────────────────────────────────────────────────────────┘
+
+[Enter] Accept  |  [R] Retry with feedback  |  [Q] Quit
+```
+
+---
+
+## 6. How to Run It
 
 ### Prerequisites
 - Python 3.11+
